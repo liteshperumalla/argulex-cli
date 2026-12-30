@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArguLex · Case Research</title>
+<style>
+  :root { color-scheme: light; font: 16px/1.55 system-ui, sans-serif; color: #172b30; background: #f5f4ee; }
+  * { box-sizing: border-box; }
+  [hidden] { display:none !important; }
+  body { margin: 0; }
+  header { padding: 1.2rem max(1.25rem, calc((100vw - 70rem) / 2)); background: #132b30; color: #fff; }
+  header strong { font-size: 1.25rem; letter-spacing: .02em; }
+  main { max-width: 72.5rem; margin: 0 auto; padding: 2.25rem 1.25rem; }
+  h1, h2 { margin: 0 0 .8rem; line-height: 1.2; }
+  h1 { font: 2.5rem Georgia, serif; }
+  h2 { font-size: 1.15rem; }
+  form, article, aside { background: #fff; border: 1px solid #d8dfda; border-radius: .75rem; padding: 1.25rem; }
+  label { display: block; font-weight: 650; margin-bottom: .4rem; }
+  textarea { width: 100%; min-height: 5rem; resize: vertical; padding: .75rem; font: inherit; border: 1px solid #8b9e98; border-radius: .45rem; }
+  select { display: block; font: inherit; color: inherit; padding: .38rem .55rem; background: #fff; border: 1px solid #8b9e98; border-radius: .4rem; }
+  [for=provider] { margin-top: .55rem; }
+  .actions { display: flex; flex-wrap: wrap; gap: .65rem; margin-top: .7rem; }
+  button { cursor: pointer; font: inherit; padding: .45rem .8rem; border: 1px solid #1b4d45; border-radius: .4rem; background: #1b4d45; color: white; }
+  button[type=button] { color: #1b4d45; background: white; }
+  button:disabled { opacity: .65; cursor: wait; }
+  #status { min-height: 1.55em; margin: .75rem 0; }
+  .authority { margin: 0 0 1rem; }
+  .authority h2 { margin-bottom: .35rem; }
+  .authority dl { margin: 1rem 0; }
+  .authority dt { font-weight: 650; margin-top: .7rem; }
+  .authority dd { margin: 0; }
+  .authority small { display: block; }
+  .authority label { display: flex; align-items: baseline; gap: .45rem; font-weight: 400; margin: .7rem 0 0; }
+  .results { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 1rem; }
+  #answer { white-space: pre-wrap; overflow-wrap: anywhere; }
+  details { border-top: 1px solid #d8dfda; padding: .75rem 0; }
+  summary { cursor: pointer; font-weight: 650; }
+  blockquote { margin: .65rem 0; padding-left: .65rem; border-left: .2rem solid #b3c4bd; }
+  a { color: #1b4d45; }
+  #workspace { margin-top: 1rem; }
+  #workspace-list { display: grid; gap: .5rem; margin: .8rem 0; }
+  #workspace-list button { text-align: left; overflow-wrap: anywhere; }
+  #workspace-detail { white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 1rem; }
+  #workspace-notes { min-height: 3rem; }
+  @media (max-width: 720px) { .results { grid-template-columns: 1fr; } }
+</style>
+<header><strong>ArguLex</strong> <a href="/documents" style="color:white;margin-left:1.5rem">Document review</a> <div id="auth-controls" style="display:inline-block;margin-left:auto" hidden><form style="background:transparent;border:0;padding:0;margin:0" method="post" action="/auth/logout"><button type="submit" style="margin:0">Sign out</button></form></div></header>
+<main>
+  <h1>Case research</h1>
+  <p id="corpus"></p>
+  <form id="research">
+    <label for="question">Question about a court opinion</label>
+    <p id="shield-notice" hidden>Prompt Shields checks your question and retrieved public evidence before generation. Do not enter confidential information.</p>
+    <textarea id="question" required maxlength="4000" placeholder="Enter a case name, citation, or legal research question"></textarea>
+    <label for="provider">Answer provider</label>
+    <select id="provider">
+      <option value="">Server default</option>
+      <option value="groq">Groq</option>
+      <option value="openrouter">OpenRouter</option>
+      <option value="azure">Azure OpenAI</option>
+      <option value="gemini">Gemini Flash-Lite</option>
+      <option value="gemini-pro">Gemini Pro (paid)</option>
+    </select>
+    <div class="actions">
+      <button id="submit">Research case</button>
+      <button type="button" id="example" disabled>Use example question</button>
+    </div>
+  </form>
+  <p id="status" role="status"></p>
+  <article id="authority" class="authority" aria-label="Authority card" hidden></article>
+  <div class="results">
+    <article>
+      <h2>Answer</h2>
+      <div id="answer">Your answer will appear here.</div>
+    </article>
+    <aside>
+      <h2>Evidence</h2>
+      <p id="retrieval" hidden></p>
+      <div id="sources">Retrieved passages will appear here.</div>
+    </aside>
+  </div>
+  <article id="workspace" hidden>
+    <h2>Saved research</h2>
+    <p>Save a completed research snapshot for 90 days. Public or synthetic material only; do not save client information or confidential documents.</p>
+    <label for="workspace-notes">Notes (optional)</label>
+    <textarea id="workspace-notes" maxlength="4000"></textarea>
+    <label><input type="checkbox" id="workspace-consent"> I confirm this snapshot contains only public or synthetic material.</label>
+    <div class="actions">
+      <button type="button" id="workspace-save" disabled>Save current research</button>
+      <button type="button" id="workspace-refresh">Refresh saved research</button>
+    </div>
+    <p id="workspace-status" role="status"></p>
+    <div id="workspace-list"></div>
+    <section id="workspace-detail" hidden></section>
+    <button type="button" id="workspace-delete" hidden>Delete selected snapshot</button>
+  </article>
+</main>
+<script>
+fetch("/auth/status", {cache:"no-store"}).then(r=>r.ok?r.json():null).then(s=>{
+  if(s&&s.enabled&&s.signed_in)document.querySelector("#auth-controls").hidden=false;
+}).catch(()=>{});
+  const form = document.querySelector("#research");
+  const question = document.querySelector("#question");
+  const submit = document.querySelector("#submit");
+  const provider = document.querySelector("#provider");
+  const answer = document.querySelector("#answer");
+  const sources = document.querySelector("#sources");
+  const retrieval = document.querySelector("#retrieval");
+  const retrievalLabels = {
+    "azure-hybrid": "Azure Search keywords + local vectors",
+    "azure-cloud-hybrid": "Azure Search vectors + keywords",
+    "azure-cloud-no-keyword-matches": "Azure Search vectors (no keyword matches)",
+    "azure-cloud-vector": "Azure Search vectors",
+    "azure-cloud-vector-fallback": "Azure Search vectors (keyword service unavailable)",
+    "azure-no-keyword-matches": "Local vectors · Azure Search returned no keyword matches",
+    "local-hybrid": "Local keywords + local vectors",
+    "local-fallback": "Local keywords + local vectors · Azure Search unavailable",
+    "vector-fallback": "Local vectors · Azure Search unavailable",
+    "vector-only": "Local vectors",
+  };
+  const authority = document.querySelector("#authority");
+  const example = document.querySelector("#example");
+  let exampleCase;
+  const status = document.querySelector("#status");
+
+  const workspace = document.querySelector("#workspace");
+  const workspaceSave = document.querySelector("#workspace-save");
+  const workspaceConsent = document.querySelector("#workspace-consent");
+  const workspaceNotes = document.querySelector("#workspace-notes");
+  const workspaceStatus = document.querySelector("#workspace-status");
+  const workspaceList = document.querySelector("#workspace-list");
+  const workspaceDetail = document.querySelector("#workspace-detail");
+  const workspaceDelete = document.querySelector("#workspace-delete");
+  const workspaceRefresh = document.querySelector("#workspace-refresh");
+  let snapshot = null;
+  let selected = null;
+  let workspaceBusy = false;
+  function updateWorkspaceControls() {
+    workspaceSave.disabled = workspaceBusy || !snapshot || !workspaceConsent.checked;
+    workspaceDelete.disabled = workspaceBusy || !selected;
+    workspaceRefresh.disabled = workspaceBusy;
+    workspaceList.querySelectorAll("button").forEach(btn => { btn.disabled = workspaceBusy; });
+  }
+  async function workspaceRequest(path = "", options = {}) {
+    const response = await fetch("/workspaces" + path, { cache: "no-store", ...options });
+    if (response.status === 401) throw new Error("Sign in again to access saved research.");
+    if (!response.ok) throw new Error("Saved research request failed. Check Cosmos DB access and try again.");
+    return response.status === 204 ? null : response.json();
+  }
+  async function workspaceAction(action) {
+    if (workspaceBusy) return;
+    workspaceBusy = true;
+    updateWorkspaceControls();
+    try { await action(); }
+    catch (error) { workspaceStatus.textContent = error.message || "Saved research unavailable."; }
+    finally { workspaceBusy = false; updateWorkspaceControls(); }
+  }
+  function clearSelected() {
+    selected = null;
+    workspaceDetail.hidden = true;
+    workspaceDetail.replaceChildren();
+    workspaceDelete.hidden = true;
+  }
+  async function refreshWorkspace() {
+    const records = await workspaceRequest();
+    workspaceList.replaceChildren();
+    for (const record of records) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = record.question + " · " + new Date(record.created_at).toLocaleString();
+      button.addEventListener("click", () => workspaceAction(async () => {
+        const item = await workspaceRequest("/" + encodeURIComponent(record.id));
+        selected = item.id;
+        workspaceDetail.textContent = [
+          item.question, "Saved snapshot (not revalidated):", item.answer,
+          item.notes && "Notes: " + item.notes,
+          "Evidence:", ...item.sources.map(source =>
+            "[" + source.number + "] " + (source.case_name || "Opinion") + "\n" +
+            source.passage + "\n" + (source.url || "")),
+        ].filter(Boolean).join("\n\n");
+        workspaceDetail.hidden = false;
+        workspaceDelete.hidden = false;
+      }));
+      workspaceList.append(button);
+    }
+    workspaceStatus.textContent = records.length ? "Latest " + records.length + " snapshots." : "No saved research yet.";
+  }
+  workspaceConsent.addEventListener("change", updateWorkspaceControls);
+  workspaceRefresh.addEventListener("click", () => workspaceAction(refreshWorkspace));
+  workspaceSave.addEventListener("click", () => workspaceAction(async () => {
+    if (!snapshot || !workspaceConsent.checked) return;
+    await workspaceRequest("", { method: "POST", headers: {"Content-Type":"application/json"},
+      body: JSON.stringify({...snapshot, notes: workspaceNotes.value, consent: true}) });
+    snapshot = null;
+    workspaceConsent.checked = false;
+    workspaceNotes.value = "";
+    await refreshWorkspace();
+    workspaceStatus.textContent = "Research saved for 90 days.";
+  }));
+  workspaceDelete.addEventListener("click", () => {
+    if (!selected || !window.confirm("Delete this saved snapshot?")) return;
+    workspaceAction(async () => {
+      await workspaceRequest("/" + encodeURIComponent(selected), { method: "DELETE" });
+      clearSelected();
+      await refreshWorkspace();
+      workspaceStatus.textContent = "Snapshot deleted.";
+    });
+  });
+  workspaceRequest("/status").then(info => {
+    if (info.enabled) {
+      workspace.hidden = false;
+      workspaceAction(refreshWorkspace);
+    }
+  }).catch(() => {});
+
+  fetch("/guardrails/status", {cache:"no-store"}).then(r=>r.ok?r.json():null).then(info=>{
+    if(info && info.prompt_shields)document.querySelector("#shield-notice").hidden=false;
+  }).catch(()=>{});
+  fetch("/corpus")
+    .then(response => response.ok ? response.json() : null)
+    .then(info => {
+      if (!info) return;
+      const passages = info.passage_count ? ` · ${info.passage_count} passages` : "";
+      document.querySelector("#corpus").textContent =
+        `${info.case_count} opinions${passages} · ${info.embedding_model}`;
+      exampleCase = info.example_case;
+      example.disabled = !exampleCase;
+    })
+    .catch(() => {});
+
+  example.addEventListener("click", () => {
+    question.value = `What did the court decide in ${exampleCase}?`;
+    question.focus();
+  });
+
+  function showAuthority(card) {
+    authority.replaceChildren();
+    const heading = document.createElement("h2");
+    heading.textContent = card.case_name || "Court opinion";
+    const metadata = document.createElement("p");
+    metadata.textContent = [
+      card.court, card.date_filed, card.publication_status, ...card.citations,
+      card.docket_number && `Docket ${card.docket_number}`,
+    ].filter(Boolean).join(" · ");
+    authority.append(heading, metadata);
+
+    const evidence = document.createElement("dl");
+    for (const [kind, label] of [
+      ["disposition", "Disposition excerpt"], ["posture", "Procedural posture excerpt"],
+      ["holding", "Potential holding excerpt"],
+    ]) {
+      const term = document.createElement("dt");
+      term.textContent = label;
+      const value = document.createElement("dd");
+      const passage = card.passages[kind];
+      if (passage) {
+        const quote = document.createElement("blockquote");
+        quote.textContent = passage.passage;
+        const location = document.createElement("small");
+        location.textContent = passage.page ? `PDF page ${passage.page}` : "CourtListener opinion text";
+        value.append(quote, location);
+      } else {
+        value.textContent = "No excerpt identified.";
+      }
+      evidence.append(term, value);
+    }
+    authority.append(evidence);
+    if (card.url?.startsWith("https://www.courtlistener.com/opinion/")) {
+      const source = document.createElement("a");
+      source.href = card.url;
+      source.target = "_blank";
+      source.rel = "noopener noreferrer";
+      source.textContent = "Read the opinion on CourtListener";
+      authority.append(source);
+    }
+    const treatment = document.createElement("p");
+    treatment.textContent = "Subsequent treatment requires review.";
+    const reviewed = document.createElement("label");
+    const checkbox = document.createElement("input");
+    checkbox.type = "checkbox";
+    reviewed.append(checkbox, "I reviewed the excerpts");
+    authority.append(treatment, reviewed);
+    authority.hidden = false;
+  }
+
+  function showSources(records, cited = new Set(), complete = false) {
+    sources.replaceChildren();
+    if (!records.length) {
+      sources.textContent = "No passages retrieved.";
+      return;
+    }
+
+    const candidates = document.createElement("details");
+    const heading = document.createElement("summary");
+    const candidateCount = records.filter(source => !cited.has(source.number)).length;
+    heading.textContent = `Other search matches (${candidateCount})`;
+    candidates.append(heading);
+    if (complete && !cited.size) {
+      const notice = document.createElement("p");
+      notice.textContent = "The answer did not cite any retrieved passages.";
+      sources.append(notice);
+    }
+    for (const source of records) {
+      const details = document.createElement("details");
+      details.id = `passage-${source.number}`;
+      const title = document.createElement("summary");
+      title.textContent = `[${source.number}] ${source.case_name || "Opinion excerpt"}`;
+      details.append(title);
+      const metadata = [source.court, source.date_filed, source.page && `PDF page ${source.page}`]
+        .filter(Boolean);
+      if (metadata.length) {
+        const info = document.createElement("p");
+        info.textContent = metadata.join(" · ");
+        details.append(info);
+      }
+      const passage = document.createElement("blockquote");
+      passage.textContent = source.passage;
+      details.append(passage);
+      if (source.url?.startsWith("https://www.courtlistener.com/opinion/")) {
+        const link = document.createElement("a");
+        link.href = source.url;
+        link.textContent = "Open court opinion";
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        details.append(link);
+      }
+      const parent = cited.has(source.number) ? sources : candidates;
+      parent.append(details);
+    }
+    if (candidateCount) sources.append(candidates);
+  }
+
+  function linkCitations(records) {
+    const available = new Set(records.map(source => source.number));
+    const cited = new Set();
+    const text = answer.textContent;
+    const content = document.createDocumentFragment();
+    let offset = 0;
+    for (const match of text.matchAll(/\[([0-9]{1,6}(?:\s*,\s*[0-9]{1,6})*)\]/g)) {
+      content.append(text.slice(offset, match.index + 1));
+      for (const part of match[1].split(/([0-9]+)/)) {
+        const number = Number(part);
+        if (!part.trim() || !available.has(number)) {
+          content.append(part);
+          continue;
+        }
+        cited.add(number);
+        const link = document.createElement("a");
+        link.href = `#passage-${number}`;
+        link.textContent = part;
+        link.setAttribute("aria-label", `Open cited passage ${number}`);
+        link.addEventListener("click", () => {
+          document.getElementById(`passage-${number}`).open = true;
+        });
+        content.append(link);
+      }
+      content.append("]");
+      offset = match.index + match[0].length;
+    }
+    content.append(text.slice(offset));
+    answer.replaceChildren(content);
+    return cited;
+  }
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const prompt = question.value.trim();
+    if (!prompt || submit.disabled) return;
+    submit.disabled = true;
+    snapshot = null;
+    workspaceConsent.checked = false;
+    workspaceNotes.value = "";
+    updateWorkspaceControls();
+    const chosenProvider = provider.value;
+    answer.textContent = "";
+    authority.hidden = true;
+    authority.replaceChildren();
+    sources.textContent = "Searching opinions…";
+    retrieval.hidden = true;
+    status.textContent = "Retrieving passages…";
+    let complete = false;
+    let records = [];
+
+    function handleEvent(frame) {
+      let type = "message";
+      const data = [];
+      for (const line of frame.split("\n")) {
+        if (line.startsWith("event: ")) type = line.slice(7);
+        if (line.startsWith("data: ")) data.push(line.slice(6));
+      }
+      const value = data.join("\n");
+      if (type === "sources") {
+        records = JSON.parse(value);
+        showSources(records);
+        status.textContent = records.length ? "Drafting answer…" : "";
+      } else if (type === "authority") {
+        showAuthority(JSON.parse(value));
+      } else if (type === "generation_error") {
+        throw new Error(value);
+      } else if (type === "close") {
+        complete = true;
+      } else if (data.length) {
+        answer.textContent += value;
+      }
+    }
+
+    try {
+      const response = await fetch("/streamresponse", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ prompt, provider: chosenProvider || null }),
+      });
+      if (response.status === 401) throw new Error("Sign-in expired. Reload this page to sign in again.");
+      if (!response.ok || !response.body) {
+        const error = await response.json().catch(()=>null);
+        const detail = typeof error?.detail === "string" ? error.detail : "";
+        throw new Error(/^(Possible prompt injection detected|Prompt Shields|Research exceeds Prompt Shields)/.test(detail)
+          ? detail : "ArguLex could not start the request.");
+      }
+      const label = retrievalLabels[response.headers.get("X-ArguLex-Retrieval")];
+      retrieval.textContent = label || "";
+      retrieval.hidden = !label;
+      let pending = "";
+      const reader = response.body.pipeThrough(new TextDecoderStream()).getReader();
+      try {
+        while (true) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          pending += value;
+          let separator;
+          while ((separator = pending.indexOf("\n\n")) !== -1) {
+            handleEvent(pending.slice(0, separator));
+            pending = pending.slice(separator + 2);
+          }
+        }
+      } finally {
+        await reader.cancel();
+        reader.releaseLock();
+      }
+      if (!complete) throw new Error("The connection ended before the answer finished.");
+      showSources(records, linkCitations(records), true);
+      status.textContent = "Research complete.";
+      if (records.length && answer.textContent.trim()) {
+        snapshot = {question: prompt, answer: answer.textContent, provider: chosenProvider,
+                    sources: records, retrieval: retrieval.textContent};
+        updateWorkspaceControls();
+      }
+    } catch (error) {
+      status.textContent = error.message || "The research request failed.";
+      if (!answer.textContent) answer.textContent = "No answer was generated.";
+      if (sources.textContent === "Searching opinions…") sources.textContent = "No passages received.";
+    } finally {
+      submit.disabled = false;
+    }
+  });
+</script>
+</html>

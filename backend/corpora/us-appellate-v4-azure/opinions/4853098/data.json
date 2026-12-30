@@ -1,0 +1,69 @@
+{
+  "absolute_url": "/opinion/4853098/rice-v-gonzalez/",
+  "attorney": "Skyler Thomas Rice, Pro Se.",
+  "caseName": "Rice v. Gonzalez",
+  "caseNameFull": "",
+  "citation": [
+    "985 F.3d 1069"
+  ],
+  "citeCount": 32,
+  "cluster_id": 4853098,
+  "court": "Court of Appeals for the Fifth Circuit",
+  "court_citation_string": "5th Cir.",
+  "court_id": "ca5",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2021-02-02",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "20-20263",
+  "docket_id": 58997542,
+  "judge": "Elrod, Jones, Smith",
+  "lexisCite": "",
+  "meta": {
+    "timestamp": "2026-11-29T23:41:57.018944Z",
+    "date_created": "2021-02-03T02:00:30.592901Z",
+    "score": {
+      "bm25": 13.026476
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": 1655,
+      "cites": [],
+      "download_url": null,
+      "id": 11647873,
+      "joined_by_ids": [],
+      "local_path": null,
+      "meta": {
+        "timestamp": "2026-11-29T23:41:56.603775Z",
+        "date_created": "2026-11-29T23:40:46.539343Z"
+      },
+      "ordering_key": 1,
+      "per_curiam": false,
+      "sha1": "",
+      "snippet": "\nEDITH H. JONES, Circuit Judge:\nAppellant Rice, a detainee in the Harris County, Texas, jail awaiting trial, filed what he described as a petition for writ of habeas corpus seeking release from pretrial custody because, he contended, no conditions at the jail were sufficient to protect his constitutional rights in the midst of the COVID-19 crisis. Some confusion ensued when his petition and a separate memorandum in support of either \"a writ of habeas ",
+      "type": "lead-opinion"
+    }
+  ],
+  "panel_ids": [
+    992,
+    1655,
+    3011
+  ],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    4656877,
+    11647873
+  ],
+  "source": "CS",
+  "status": "Published",
+  "suitNature": "Prisoner w/ out Counsel",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:ca5 filed_after:2015-01-01"
+}

@@ -1,0 +1,72 @@
+{
+  "absolute_url": "/opinion/4548665/james-rubio-v-lorie-davis-director/",
+  "attorney": "\n  James Rubio, Pro Se.\n , \n  Adam Fellows, Craig McCam Jacobs, Assistant Attorney General, Office of the Attorney General, Law Enforcement Defense Division, Austin, TX, for Respondent-Appellee.\n ",
+  "caseName": "James Rubio v. Lorie Davis, Director",
+  "caseNameFull": "James RUBIO, Petitioner-Appellant v. Lorie DAVIS, Director, Texas Department of Criminal Justice, Correctional Institutions Division, Respondent-Appellee",
+  "citation": [
+    "907 F.3d 860"
+  ],
+  "citeCount": 4,
+  "cluster_id": 4548665,
+  "court": "Court of Appeals for the Fifth Circuit",
+  "court_citation_string": "5th Cir.",
+  "court_id": "ca5",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2018-10-30",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "16-20671",
+  "docket_id": 8108216,
+  "judge": "Elrod, Higginson, Engelhardt",
+  "lexisCite": "",
+  "meta": {
+    "timestamp": "2024-06-22T01:15:55.256628Z",
+    "date_created": "2018-10-31T00:00:25.760781Z",
+    "score": {
+      "bm25": 12.788738
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [
+        31743,
+        107679,
+        112262,
+        117942,
+        433896,
+        508194,
+        1269282
+      ],
+      "download_url": "http://www.ca5.uscourts.gov/opinions/pub/16/16-20671-CV0.pdf",
+      "id": 4325918,
+      "joined_by_ids": [],
+      "local_path": "pdf/2018/10/30/james_rubio_v._lorie_davis_director.pdf",
+      "meta": {
+        "timestamp": "2025-10-25T16:34:37.346192Z",
+        "date_created": "2018-10-31T00:00:25.767321Z"
+      },
+      "ordering_key": null,
+      "per_curiam": false,
+      "sha1": "367067d36c3aec99c802c3399e69a2662d03bd97",
+      "snippet": "\n\n\n  STEPHEN A. HIGGINSON, Circuit Judge:\n \n\n  James Rubio appeals the dismissal of his petition for habeas corpus for lack of jurisdiction. This court granted a certificate of appealability on the narrow question of whether Rubio was \"in custody\" under the challenged state court judgment. Because we hold that Rubio satisfies the custody requirement, we reverse.\n \n\n  I.\n \n",
+      "type": "combined-opinion"
+    }
+  ],
+  "panel_ids": [],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    4325918
+  ],
+  "source": "CU",
+  "status": "Published",
+  "suitNature": "Prisoner w/ out Counsel",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:ca5 filed_after:2015-01-01"
+}

@@ -1,0 +1,12 @@
+{
+  "caseName": "Ex parte Brown",
+  "caseNameFull": "Ex parte John Brown",
+  "court": "Supreme Court of the United States",
+  "dateFiled": "1940-02-12",
+  "citation": [
+    "309 U.S. 625"
+  ],
+  "status": "Published",
+  "source_dataset": "harvard-lil/cold-cases",
+  "absolute_url": "/opinion/8193203/"
+}

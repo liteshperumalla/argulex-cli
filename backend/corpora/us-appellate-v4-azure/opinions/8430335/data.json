@@ -1,0 +1,68 @@
+{
+  "absolute_url": "/opinion/8430335/habeas-corpus-res-ctr-v-us-dept-of-justice/",
+  "attorney": "",
+  "caseName": "Habeas Corpus Res. Ctr. v. U.S. Dep't of Justice",
+  "caseNameFull": "HABEAS CORPUS RESOURCE CENTER, applicants v. UNITED STATES DEPARTMENT OF JUSTICE",
+  "citation": [
+    "137 S. Ct. 910",
+    "197 L. Ed. 2d 83",
+    "85 U.S.L.W. 3362",
+    "2017 WL 388077",
+    "2017 U.S. LEXIS 916"
+  ],
+  "citeCount": 0,
+  "cluster_id": 8430335,
+  "court": "Supreme Court of the United States",
+  "court_citation_string": "SCOTUS",
+  "court_id": "scotus",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2017-01-27",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "16-880",
+  "docket_id": 65626798,
+  "judge": "",
+  "lexisCite": "2017 U.S. LEXIS 916",
+  "meta": {
+    "timestamp": "2026-03-12T22:14:43.870046Z",
+    "date_created": "2022-10-24T22:37:14.232426Z",
+    "score": {
+      "bm25": 197.62468
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [],
+      "download_url": null,
+      "id": 8400692,
+      "joined_by_ids": [],
+      "local_path": null,
+      "meta": {
+        "timestamp": "2026-03-12T22:14:43.868221Z",
+        "date_created": "2022-10-24T22:37:14.239827Z"
+      },
+      "ordering_key": null,
+      "per_curiam": false,
+      "sha1": "",
+      "snippet": "Application to recall and stay the mandate pending disposition of the petition for writ of certiorari presented to Justice KENNEDY and by him referred to the Court denied.",
+      "type": "lead-opinion"
+    }
+  ],
+  "panel_ids": [],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    8400692
+  ],
+  "source": "U",
+  "status": "Published",
+  "suitNature": "",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:scotus filed_after:2015-01-01"
+}

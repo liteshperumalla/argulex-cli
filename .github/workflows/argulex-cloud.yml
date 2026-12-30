@@ -1,0 +1,79 @@
+name: ArguLex cloud CI and delivery
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: Publish a tested candidate to the existing private GHCR package (no Azure deployment)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: argulex-cloud-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    if: github.event_name != 'workflow_dispatch' || !inputs.publish
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - name: Build and test isolated runtime
+        run: bash deploy/ci_build.sh
+
+  publish:
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' && github.repository == 'liteshperumalla/argulex-ci'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      packages: write
+    steps:
+      - name: Check out source
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - name: Build and test exact candidate
+        run: bash deploy/ci_build.sh
+      - name: Publish single-platform candidate and verify registry digest
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          export DOCKER_CONFIG="$(mktemp -d)"
+          trap 'docker logout ghcr.io >/dev/null 2>&1 || true; rm -rf "$DOCKER_CONFIG"' EXIT
+          printf '%s' "$GHCR_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          unset GHCR_TOKEN
+          package=ghcr.io/liteshperumalla/argulex-cloud
+          tag="ci-${GITHUB_SHA}-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          ref="$package:$tag"
+          docker tag argulex:ci "$ref"
+          docker image push --platform linux/amd64 "$ref"
+          manifest="$(docker buildx imagetools inspect "$ref")"
+          digest="$(printf '%s\n' "$manifest" | awk '$1=="Digest:" {print $2; exit}')"
+          media="$(printf '%s\n' "$manifest" | awk '$1=="MediaType:" {print $2; exit}')"
+          [[ "$digest" =~ ^sha256:[a-f0-9]{64}$ ]]
+          [[ "$media" == application/vnd.oci.image.manifest.v1+json || "$media" == application/vnd.docker.distribution.manifest.v2+json ]]
+          pinned="$package@$digest"
+          docker buildx imagetools inspect "$pinned"
+          {
+            echo '### Tested release candidate'
+            echo
+            echo "Commit: $GITHUB_SHA"
+            echo
+            echo "Immutable image: \`$pinned\`"
+            echo
+            echo 'Azure has not been modified. Promote only after review.'
+          } >> "$GITHUB_STEP_SUMMARY"

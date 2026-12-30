@@ -1,0 +1,1325 @@
+Edith H. Jones, Circuit Judge:
+In a second round of en banc review, we conclude that this case, whose aim was to revise by federal decree the Texas state court procedures for felony and misdemeanor pretrial bail, should never have been brought in federal court. We hold that a string of consistent Supreme Court authority commencing with
+Younger v. Harris,
+401 U.S. 37
+,
+91 S. Ct. 746
+,
+27 L.Ed.2d 669
+(1971), requires federal courts to abstain from revising state bail bond procedures on behalf of those being criminally prosecuted, when state procedures allow the accused adequate opportunities to raise their federal claims.
+Recent years saw a surge of interest in criminal procedure reform. Lawsuits have been filed nationwide seeking to mitigate state and local bail bonding requirements.
+1
+One such suit resulted in a decision by this court that approved broad changes to misdemeanor bail bond procedures in Harris County, Texas.
+Compare ODonnell v. Harris Cnty.,
+882 F.3d 528
+(5th Cir. 2018),
+withdrawn and superseded on panel reh'g,
+892 F.3d 147
+(5th Cir. 2018)
+(ODonnell I), with ODonnell v. Goodhart,
+900 F.3d 220
+(5th Cir. 2018)
+(ODonnell II)
+(trimming terms of original remedial order). This case followed in its wake. But
+ODonnell's
+analysis was debatable, though it bound the district court and our initial three-judge appellate panel in regard to Dallas County procedures.
+See Daves v. Dallas Cnty.,
+984 F.3d 381
+(5th Cir. 2020),
+vacated,
+988 F.3d 834
+(5th Cir. 2021). The panel
+*621
+decision here affirmed in part preliminary injunctive relief mirroring that in
+ODonnell
+and remanded for further proceedings.
+Id.
+at 388, 414.
+In due course, our court voted to reconsider this case en banc.
+Daves v. Dallas Cnty.,
+988 F.3d 834
+(5th Cir. 2021). While the en banc case was pending, the Texas legislature passed a new law (Act of August 31, 2021, 87th Tex. Leg. 2d C.S., S.B. 6) ("S.B. 6") that adopted some of
+ODonnell's
+innovations while tightening other bonding requirements. With this complex backdrop, the en banc court resolved several issues raised by
+ODonnell,
+2
+deferred deciding others,
+3
+and remanded for the district court to consider two issues: whether the case has been mooted by the new law's taking effect, and whether the federal courts should have abstained pursuant to the body of caselaw rooted in
+Younger v. Harris.
+4
+The district court then declared moot the plaintiffs' challenge to Dallas County bail procedures, but it concluded the federal court should not have abstained.
+This opinion completes our en banc review by addressing the district court's decisions on the remanded questions. Although the parties' dispute has become moot in light of S.B. 6, the antecedent question of federal jurisdiction remains.
+BACKGROUND
+A complete factual and procedural background appears in the initial en banc decision in this case.
+Daves v. Dallas Cnty.,
+22 F.4th 522, 529-31
+(5th Cir. 2022). A few relevant highlights may be recapitulated. The plaintiffs, proceeding as a class, comprised people who had been charged with misdemeanor and felony crimes in Dallas County and who were allegedly unconstitutionally incarcerated pretrial solely because they were financially unable to post required bail. Bail decisions, they claimed, were made via an offense-based schedule promulgated by the district and county court at law judges.
+5
+The schedule allegedly prevented consideration of the defendants' ability to pay, and it was rigidly enforced by the magistrate judges who initially make these decisions. The County Sheriff correspondingly violated arrestees' constitutional rights by jailing them for failure to make bail. Thus, the plaintiffs were all subject to ongoing state criminal proceedings.
+Were the federal court to agree that pretrial incarceration despite inability to pay for bail is unconstitutional, the plaintiffs proposed a variety of fundamental alterations in the pretrial decisional process, including but not limited to obtaining detailed financial assessments from each
+*622
+arrestee, strict time limits for decision-making, and the possibility of immediate appeal. As had happened in the
+ODonnell
+case, the plaintiffs sought the appointment of a federal monitor over the Dallas County criminal justice system. Among other things, the monitor would receive periodic reports and be empowered to respond to any individual defendant or his counsel or family member who believed at any time that the federally installed bail procedures were not being followed. The district court held a hearing, found the local processes unconstitutional on the above-stated basis,
+6
+and ordered a preliminary injunction essentially in accord with plaintiffs' prescription.
+After this court's en banc decision winnowed nonjusticiable claims and remanded, there remained potential liability of the Dallas magistrates (for declaratory relief only pursuant to Section 1983(e)), the Sheriff, and the County. The district court thoroughly considered the two issues we remanded. The district court now declared that the controversy had become moot by the passage and December 2, 2021, effective date of S.B. 6. Substantial changes to statewide bail bond procedures had been wrought, which directly affected the plaintiffs' claims.
+7
+Overall, the court found, it could not assess the impact of the statutory changes based on a superseded legal regime and proceedings that had occurred years earlier. S.B. 6 had mooted the controversy.
+With respect to
+Younger
+abstention, the court focused on the doctrine's requirement that a plaintiff must have an "adequate opportunity" in the state proceedings to raise his constitutional challenges. The court relied on a statement in
+Gibson v. Berryhill
+that
+"[Younger]
+naturally presupposes the opportunity to raise and have timely decided by a competent state tribunal the federal issues involved."
+411 U.S. 564, 577
+,
+93 S. Ct. 1689, 1697
+,
+36 L.Ed.2d 488
+(1973). The district court deduced, "for an alternative mechanism to press federal claims in state court to qualify as adequate, it must be
+timely."
+(emphasis original). But state habeas proceedings to challenge bail amounts would be "inadequate, i.e., too slow." The court therefore declined to abstain based on
+Younger
+and its progeny.
+Having retained jurisdiction, the en banc court obtained supplemental briefing from the parties before re-evaluating the remanded issues. Plaintiffs continue to contend that Dallas bail bond hearings fall short under the Constitution because there is no requirement of adversary procedures to determine bail, no requirement of factfindings on the record that pretrial detention is necessary to satisfy a compelling state interest, and no presumption against cash bail. The district court's decision on
+*623
+abstention is discretionary, but we review
+de novo
+whether the prerequisites of abstention have been satisfied. See
+Tex. Ass'n of Bus. v. Earle,
+388 F.3d 515, 518
+(5th Cir. 2004). A ruling on mootness is reviewed
+de novo.
+DISCUSSION
+1. Abstention
+Despite the possibility of mootness, this court has discretion to determine whether a federal court should have proceeded to the merits of plaintiffs' bail "reform" lawsuit in the first place. Justice Ginsburg succinctly restated the applicable principles in
+Sinochem International v. Malaysia International Shipping,
+549 U.S. 422, 430-31
+,
+127 S. Ct. 1184, 1191
+,
+167 L.Ed.2d 15
+(2007). To paraphrase her writing, a federal court may not rule on the merits of a case without first determining its jurisdiction,
+8
+but there is no mandatory "sequencing of jurisdictional issues,"
+9
+and a federal court has leeway "to choose among threshold grounds for denying audience to a case on the merits."
+Id.
+at 431
+,
+127 S. Ct. at 1191
+(quoting
+Ruhrgas AG v. Marathon Oil Co.,
+526 U.S. 574, 585
+,
+119 S. Ct. 1563, 1570
+,
+143 L.Ed.2d 760
+(1999)). As
+Sinochem
+further illustrated, "a federal court [need not] decide whether the parties present an Article III case or controversy before abstaining under
+Younger v. Harris."
+Id.
+The imperative of reconsidering abstention here is clear. A number of cases in this circuit and others are asking federal courts to judicially order and enforce state court bail reforms. Several federal courts, including the
+ODonnell I
+court, have rejected abstention without exhaustive consideration. But if abstention is mandated by
+Younger's
+rationale, much time and money, as well as judicial resources, will be saved on litigation in federal court. The complexity of handling claims for institutional state bail reform in federal court is well demonstrated by the justiciability issues we confronted, and avoided, in the initial en banc proceeding. Friction exists with state criminal courts where, overlooking or misinterpreting abstention, federal courts have forced bail bond changes.
+10
+Finally, the ultimate impact of abstention does not deprive plaintiffs of a remedy. If required by
+Younger
+,
+abstention means they must pursue their claims, or whatever remains of them after S.B. 6, in state courts, with the possibility of final oversight by the U.S. Supreme Court. Our Federalism, the guiding light behind
+Younger
+,
+seems to have been forgotten, especially in regard to this species of direct federal intervention into ongoing state criminal proceedings that already provide an opportunity to raise constitutional challenges.
+To counteract judicial amnesia, it is necessary to recall the origin of the
+Younger
+abstention doctrine. By the early 1970s, federal courts were awash (by the standards of that day)
+11
+in adjudicating a heady
+*624
+mix of newly created constitutional rights. Naming just a few subjects of litigation, courts were reviewing collateral attacks on state criminal convictions, adjudicating the constitutionality of state jail and prison conditions, and addressing due process questions that arose in every public setting from elementary school discipline and welfare termination to employee disputes. Ideas of deference to state governmental systems or state courts seemed to have been overshadowed by the Supreme Court's enthusiasm for effectuating novel notions of social justice and personal rights.
+Most pertinent here, federal courts had begun hearing a variety of First Amendment challenges to various state criminal laws. Their direct incursions into state criminal proceedings were spurred by the Supreme Court's decision in
+Dombrowski v. Pfister,
+380 U.S. 479
+,
+85 S. Ct. 1116
+,
+14 L.Ed.2d 22
+(1965), where the Court held that an injunction could properly be issued against enforcement of certain state criminal statutes in the face of ongoing prosecutorial actions.
+Six years later, however, the Court signaled a major retreat from
+Dombrowski
+in
+Younger v. Harris,
+an 8-1 decision with the principal opinion by Justice Black.
+12
+Younger
+rejected two notions: that adverse impacts on First Amendment rights alone could justify federal intervention, and that the ordinary pains of undertaking a de-fense against criminal charges could constitute sufficiently irreparable injury for equitable relief. 410 U.S. at 49, 53,
+91 S. Ct. at 753, 755
+. Thus, as succinctly stated in a companion case,
+Younger
+held that "a federal court should not enjoin a state criminal prosecution begun prior to the institution of the federal suit except in very unusual situations, where necessary to prevent immediate irreparable injury."
+Samuels v. Mackell,
+401 U.S. 66, 69
+,
+91 S. Ct. 764, 766
+,
+27 L.Ed.2d 688
+(1971).
+Justice Black's opinion traces a "long-standing public policy against federal interference with state court proceedings," based in part on "the basic doctrine of equity jurisprudence that courts of equity should not act, and particularly should not act to restrain a criminal prosecution, when the moving party has an adequate remedy at law and will not suffer irreparable injury if denied equitable relief."
+Younger,
+401 U.S. at 43-44
+,
+91 S. Ct. at 750
+.
+13
+The Court's opinion relied heavily for this proposition on
+Fenner v. Boykin,
+271 U.S. 240, 244
+,
+46 S. Ct. 492, 493
+,
+70 L.Ed. 927
+(1926) ("The accused should first set up and rely upon his defense in the state courts, even though this involves a challenge of the validity of some statute, unless it plainly appears that this course would not afford adequate protection."). Citing
+Fenner
+in an earlier case, Justice Frankfurter emphasized that "[f]ew public interests have a higher claim upon the discretion of a federal chancellor than the
+*625
+avoidance of needless friction with state policies ... [relating to] ... the enforcement of the criminal law."
+R.R. Comm'n of Tex. v. Pullman Co.,
+312 U.S. 496, 500
+,
+61 S. Ct. 643, 645
+,
+85 L.Ed. 971
+(1941) (citations omitted). The legacy of federal court noninterference in equity with state proceedings is over a century old.
+But there is also a deeper reason for restraining federal courts acting in equity from getting involved in state criminal prosecutions. Justice Black explained
+the notion of "comity," that is, a proper respect for state functions, a recognition of the fact that the entire country is made up of a Union of separate state governments, and a continuance of the belief that the National Government will fare best if the States and their institutions are left free to perform their separate functions in their separate ways.
+Id.
+at 44, 91 S. Ct. at 750. This arrangement he deemed "Our Federalism," with roots in the profound debates and compromises that shaped the Constitution.
+Id.
+Controversial as
+Younger
+has seemed to those steeped in the judicial activism of the last half century,
+14
+the Supreme Court, far from disavowing or materially narrowing the doctrine, repeatedly expanded its reach in the succeeding cases.
+15
+The doctrine remains controlling today, with particular application to interventions into state criminal procedures.
+Younger
+requires federal court abstention when three criteria are met: "(1) the federal proceeding would interfere with an 'ongoing state judicial proceeding'; (2) the state has an important interest in regulating the subject matter of the claim; and (3) the plaintiff has 'an adequate opportunity in the state proceedings to raise constitutional challenges.'"
+Bice v. La. Pub. Def. Bd.,
+677 F.3d 712, 716
+(5th Cir. 2012) (quoting
+Middlesex Cnty. Ethics Comm. v. Garden State Bar Ass'n,
+457 U.S. 423, 432
+,
+102 S. Ct. 2515, 2521
+,
+73 L.Ed.2d 116
+(1982)).
+16
+*626
+Rather than expound on unrelated nuances of
+Younger
+,
+we principally rely on the Supreme Court's decision in
+O'Shea v. Littleton,
+414 U.S. 488
+,
+94 S. Ct. 669
+,
+38 L.Ed.2d 674
+(1974), which is closely on point.
+17
+In
+O'Shea
+,
+the Court held that a group of plaintiffs had no standing to challenge various Cairo, Illinois criminal practices, notably including the imposition of excessive bail, which were alleged to be racially discriminatory and discriminatory against indigents.
+Id.
+at 498
+,
+94 S. Ct. at 677
+. The Court alternatively held that even if some plaintiffs had standing, the principles of
+Younger
+mandated that no federal equitable relief could be granted in the absence of irreparable injury "both great and immediate."
+Id.
+at 499,
+94 S. Ct. at 678
+(quoting
+Younger,
+401 U.S. at 46
+,
+91 S. Ct. at 751
+).
+18
+In
+O'Shea
+,
+"[t]he Court of Appeals disclaimed any intention of requiring the District Court to sit in constant day-to-day supervision of these judicial officers, but the 'periodic reporting' system it thought might be warranted would constitute a form of monitoring of the operation of state court functions that is antipathetic to established principles of comity."
+Id.
+at 501
+,
+94 S. Ct. at 679
+(footnote omitted). The Supreme Court also pointed out that any person charged with crime, who became dissatisfied with the officials' compliance with a federal injunction, would have recourse to federal court seeking compliance or even contempt. Enforcement of the injunction would mark "a major continuing intrusion ... into the daily conduct of state criminal proceedings."
+Id.
+at 502
+,
+94 S. Ct. 669
+. Such extensive federal oversight would constitute "an ongoing federal audit of state criminal proceedings ... indirectly accomplish[ing] the kind of interference that
+Younger v. Harris
+... and related cases sought to prevent."
+Id.
+at 500
+,
+94 S. Ct. at 678
+.
+19
+The Supreme Court coupled its concerns about the interference with ongoing criminal proceedings with its description of various adequate legal remedies available to the plaintiff class members in the course of criminal defense.
+Id.
+at 502
+,
+94 S. Ct. at 679
+. These included,
+inter alia,
+direct or
+*627
+postconviction collateral review; disciplinary proceedings against judges; and federal habeas relief. The Court did not engage in extensive factbound review of the "adequacy" or "timeliness" of state procedures in practice.
+Only a few years after
+O'Shea
+,
+this court found it controlling when faced with a Galveston County, Texas prisoner's complaint on behalf of himself and others against a bevy of local pretrial practices, including allegedly excessive bail determinations made against indigent defendants. See
+Tarter v. Hury,
+646 F.2d 1010, 1013
+(5th Cir. Unit A June 1981) (discussing
+O'Shea).
+This court affirmed the dismissal of the plaintiff's complaint. The court held that "[b]ecause
+O'Shea
+involved a challenge to the imposition of excessive bail, it is conclusive as to Tarter's claim for equitable relief based on that ground."
+Id.
+(footnote omitted). Just before stating this conclusion, the panel had recapitulated that the Supreme Court refused to consider declaratory or injunctive relief in
+O'Shea
+that would "require excessive federal interference in the operation of state criminal courts."
+*Id.*
+20
+Together,
+O'Shea
+and
+Tarter
+supply compelling precedent for withholding federal adjudication of the bail complaint in both
+ODonnell I
+and
+Daves.
+Yet
+ODonnell I
+held these decisions inapposite for two reasons. First, after listing the three prerequisites for
+Younger
+abstention,
+21
+the court held the third prong—adequate opportunity to raise constitutional questions in the state proceedings—was unsatisfied due to the Supreme Court's decision in
+Gerstein v. Pugh,
+420 U.S. 103
+,
+95 S. Ct. 854
+,
+43 L.Ed.2d 54
+(1975). Second, dispatching
+Younger's
+first prong,
+ODonnell I
+held that the abstention principles of comity and federalism were not implicated because "[t]he injunction sought by
+ODonnell
+seeks to impose 'nondiscretionary procedural safeguard[s],' ... [and] will not require federal intrusion into pre-trial decisions on a case-by-case basis."
+ODonnell I,
+892 F.3d at 156
+(citing
+Tarter,
+646 F.2d at 1013-14
+;
+O'Shea,
+414 U.S. at 499-502
+,
+94 S. Ct. at 677-79
+). Both of these reasons are incorrect.
+Gerstein
+at first blush appears inconsistent with
+Younger
+abstention because the Supreme Court there upheld a federal court injunction requiring a judicial hearing in Florida courts on probable cause for pretrial detention.
+Gerstein,
+420 U.S. at 125
+,
+95 S. Ct. 854
+-69. And in footnote nine, the Court's opinion states that abstention was inappropriate.
+22
+The
+ODonnell I
+panel
+*628
+relied on this footnote almost exclusively.
+ODonnell I
+interpreted this footnote to find
+Younger
+inapt because "the Supreme Court has already concluded, the relief sought by ODonnell—i.e., the improvement of pretrial procedures and practice—is
+not properly reviewed
+by criminal proceedings in state court."
+ODonnell I,
+892 F.3d at 156
+(emphasis added).
+But
+Gerstein
+is distinguishable on a number of grounds. As the Second Circuit noted, "it is elementary that what the Court said must be viewed in the light of the factual and legal setting the Court encountered."
+Wallace v. Kern,
+520 F.2d 400, 406
+(2d Cir. 1975). The
+Wallace
+court explained in detail why, under principles established in
+Younger
+and its progeny,
+Gerstein
+did not authorize a New York federal district court to require an evidentiary hearing on bail determinations within a certain period of time. See
+id.
+at 404-08.
+Wallace
+accordingly reversed the lower court's injunction. Like
+Tarter, Wallace
+is directly on point.
+To explain
+Younger
+,
+the
+Wallace
+court regarded as insupportable "[t]he proposition that the principles underlying
+Younger
+are applicable only where the federal court is seeking to enjoin a pending state criminal prosecution."
+Id.
+at 405. Observing that the Supreme Court had extended
+Younger
+to civil cases in which the state has a "particular interest,"
+Wallace
+reasoned that it would be anomalous to re-quire abstention in such civil cases "but not [in] a bail application proceeding in which the people of the State of New York have a most profound interest."
+Id.
+23
+The court moved on to discuss
+O'Shea's
+rebuke to the lower courts against conducting an "ongoing federal audit of state criminal proceedings."
+Id.
+at 406 (quoting
+O'Shea,
+414 U.S. at 500
+,
+94 S. Ct. at 678
+). The
+Wallace
+court commented:
+> This is precisely the mischief created by the order below. Having provided for new bail hearing procedures which fix the time of, the nature of and even the burden of proof in the evidentiary hearings, the order would permit a pre-trial detainee who claimed that the order was not complied with to proceed to the federal court for interpretations thereof. This would constitute not only an interference in state bail hearing procedures, but also the kind of continuing surveillance found to be objectionable in
+O'Shea.
+24
+The
+Wallace
+court further distinguished
+Gerstein
+legally and factually.
+Gerstein
+,
+the court noted, is literally surrounded by other Supreme Court decisions extending the principles of
+Younger
+abstention, two of which were decided within a few months of
+Gerstein.
+25
+Accordingly, the
+Wallace
+court found
+Gerstein
+"clearly not decisive" due to the Supreme Court's explanation that in Florida, "the federal plaintiffs there had
+no right
+to institute state habeas cor
+*629
+pus proceedings ... and that their only other state remedies were a preliminary hearing which could take place only after 30 days or an application at an arraignment, which was often delayed a month or more after arrest."
+Id.
+(emphasis added). The
+Wallace
+court stated, "[w]e do not consider this discussion feckless."
+Id.
+New York law, in contrast, was not bereft of remedies allowing defendants timely to challenge bail determinations.
+Id.
+at 407
+. Thus,
+Younger
+controlled, and the
+Wallace
+court reversed injunctive relief that would have compelled federal oversight of New York state bail procedures.
+Wallace
+remains good law in the Second Circuit. See
+Kaufman v. Kaye,
+466 F.3d 83, 86
+(2d Cir. 2006).
+Not only did
+ODonnell I
+misperceive the context and limited implications of
+Gerstein
+,
+but the court also strayed far off the mark in asserting
+Younger
+abstention is avoidable if the state court review procedures are not "properly" addressing certain constitutional claims. As the Supreme Court later explained, "the teaching of
+Gerstein
+was that the federal plaintiff must have an opportunity to press his claim in the state courts."
+Moore v. Sims,
+442 U.S. 415, 432
+,
+99 S. Ct. 2371, 2381
+,
+60 L.Ed.2d 994
+(1979) (citing
+Juidice v. Vail,
+430 U.S. 327, 336-37
+,
+97 S. Ct. 1211, 1217-18
+,
+51 L.Ed.2d 376
+(1977)).
+Juidice
+had applied
+Younger
+where "it is abundantly clear that appellees had an opportunity to present their federal claims in the state proceedings. No more is required to invoke
+Younger
+abstention.... [F]ailure to avail themselves of such opportunities does not mean that the state procedures were inadequate."
+Juidice,
+430 U.S. at 337
+,
+97 S. Ct. at 1218
+(emphases added).
+As noted,
+Gerstein
+addressed detention without a probable cause finding and without any avenue for judicial review.
+26
+All that
+Younger
+and its progeny mandate, however, is an opportunity to raise federal claims in the course of state proceedings. Texas law expressly provides mechanisms for challenging excessive bail. A person may move for bond reduction, as one of the named plaintiffs in this case successfully did. See
+TEX. CODE CRIM. P.
+art. 17.09(3). Further, "[t]he accused may at any time after being confined request a magistrate to review the written statements of the witnesses for the State as well as all other evidence available at that time in determining the amount of bail."
+Id.
+art. 17.33. In addition, "[t]he accused in any felony case shall have the right to an examining trial before indictment in the county having jurisdiction of the offense ... at which time the magistrate at the hearing shall determine the amount or sufficiency of bail, if a bailable case."
+Id.
+art. 16.01. And there appears to be no procedural bar to filing a motion for reconsideration of any of these rulings.
+A petition for habeas corpus is also available. "Where a person has been committed to custody for failing to enter into bond, he is entitled to the writ of habeas corpus, if it be stated in the petition that there was no sufficient cause for requiring bail, or that the bail required is excessive."
+Id.
+art. 11.24. The remedy is release or reduction in bail.
+Id.
+This provision is no dead letter.
+27
+Texas courts have shown
+*630
+themselves capable of reviewing bail determinations.
+See, e.g., Ex parte Gomez,
+2022 WL 2720459
+(Tex. App. July 14, 2022);
+28
+Ex parte McManus,
+618 S.W.3d 404, 406-09
+(Tex. App. 2021) (performing a holistic analysis of an excessive bail claim, including the ability to make bail);
+Ex parte Robles,
+612 S.W.3d 142, 146-49
+(Tex. App. 2020) (same);
+Ex parte Castille,
+No. 01-20-00639-CR,
+2021 WL 126272
+, at *2-6 (Tex. App. Jan. 14, 2021) (same).
+Summing up why the
+ODonnell I
+court went wrong on the third
+Younger
+prong—adequacy of state remedies—is the response offered by the Supreme Court in
+Middlesex County Ethics Committee:
+“Minimal respect for the state processes, of course, precludes any
+presumption
+that the state courts will not safeguard federal constitutional rights.”
+457 U.S. at 431
+,
+102 S. Ct. at 2521
+. That presumption was violated in
+ODonnell I's
+rejection of adequate state remedies because Texas detainees have opportunities, beyond those deemed adequate in
+O'Shea
+,
+to raise their federal claims.
+Moving to the first
+Younger
+factor—whether equitable relief by a federal court would interfere with ongoing state proceedings—the
+ODonnell I
+court concluded that the supervisory bail injunction at issue did not implicate concerns about comity and federalism because it “will not require federal intrusion into pre-trial decisions on a case-by-case basis.”
+ODonnell I,
+892 F.3d at 156
+(comparing with
+O'Shea,
+414 U.S. at 499-502
+,
+94 S. Ct. at 678-79
+). But the injunction issued in
+ODonnell I,
+and mirrored by
+Daves,
+flatly contradicts the very language in
+O'Shea
+.
+The
+ODonnell I
+“model injunction” expressly mandated the type of “periodic reporting” scheme the Supreme Court precluded.
+Compare id.
+at 164-66 (“To enforce the 48-hour timeline, the County must make a weekly report to the district court of misdemeanor defendants identified above for whom a timely individual assessment has not been held.”),
+with O'Shea,
+414 U.S. at 501
+,
+94 S. Ct. at 679
+(“‘periodic reporting’ . . . would constitute a form of monitoring of the operation of state court functions that is antipathetic to established principles of comity”).
+29
+And it opens the federal courts any time an arrestee cries foul.
+ODonnell I,
+892 F.3d at 165-66
+. Even before this court reconsidered
+ODonnell I's
+rulings en banc, we found it necessary to disapprove several of that decision's overreaching injunctive provisions.
+See ODonnell II,
+900 F.3d at 224-28
+(overruling provisions that would have freed defendants for technical noncompliance with federal orders).
+In addition to these requirements, considerable mischief remains.
+30
+To paraphrase
+Wallace
+,
+“[t]his is precisely the
+*631
+mischief created by the order below .... [T]he order would permit a pre-trial detainee who claimed that the order was not complied with to proceed to the federal court for interpretations thereof."
+520 F.2d at 406
+. Such extensive federal oversight constitutes "an ongoing federal audit of state criminal proceedings ... indirectly accomplish[ing] the kind of interference that
+Younger v. Harris
+... and related cases sought to prevent."
+O'Shea,
+414 U.S. at 500
+,
+94 S. Ct. at 678
+.
+For all of these reasons, we hold that pursuant to
+Younger, O'Shea, Tarter,
+and
+Wallace
+,
+neither
+ODonnell I
+nor this case should have been adjudicated in federal court. We overrule
+ODonnell I's
+holding against abstention.
+31
+The injunctions issued in Houston and Dallas plainly show federal court involvement to the point of ongoing interference and "audit" of state criminal procedures. Further, in stark contrast to
+Gerstein
+,
+Texas courts are neither unable nor unwilling to reconsider bail determinations under the proper circumstances, thus providing state court detainees the chance to raise federal claims without the need to come to federal court. The availability of state court remedies counsels that federal courts may not intervene under equity jurisprudence to decide these disputes.
+32
+Plaintiffs and the district court raise objections to the requirement of
+Younger
+abstention. We address them in turn.
+First, plaintiffs rely on decisions from other courts. The most significant appellate court decision that stands in tension with our conclusion is the Eleventh Circuit opinion in
+Walker v. City of Calhoun,
+901 F.3d 1245
+(11th Cir. 2018), which brushed away
+Younger
+because "[a]bstention ... has become disfavored in recent Supreme Court decisions."
+Id.
+at 1254. This is very strange. The case cited for that proposition involves state administrative litigation, not interference in criminal proceedings. See
+Sprint Commc'ns, Inc. v. Jacobs,
+571 U.S. 69, 72
+,
+134 S. Ct. 584
+, 588,
+187 L.Ed.2d 505
+(2013). The Court in
+Sprint
+detracted not a whit from
+Younger's
+ongoing force in respect of criminal adjudication. See
+Sprint,
+571 U.S. at 78
+,
+134 S. Ct. at 591
+(reaffirming that
+Younger
+continues to preclude "federal intrusion into ongoing state criminal prosecutions").
+33
+Additionally, the
+Walker
+court distinguished
+O'Shea
+on the basis, contrary to this case, that the injunction sought by the
+Walker
+plaintiffs did not contemplate ongoing interference with the prosecutorial process.
+Walker,
+901 F.3d at 1255
+. Finally, because the
+Walker
+court ended up vacating a "modest" remedial injunction ("modest" in comparison with those imposed in
+ODonnell I
+and
+II
+and in
+Daves),
+34
+it may not have viewed
+*632
+Younger
+abstention as a decisive threshold issue.
+35
+We disagree with some or all of the reasoning in other appellate court cases where
+Younger
+abstention was rejected, but in any event, they are factually far afield from this one.
+Arevalo v. Hennessy,
+for example, is factually distinguishable because the plaintiff challenging a bail determination had fully exhausted his state remedies without success, so there remained no state remedies available in which to raise his individual constitutional claims. See
+882 F.3d 763, 767
+(9th Cir. 2018). Two other cases found
+Younger
+inapplicable where plaintiffs challenged law enforcement practices that, in parallel with
+Gerstein
+,
+essentially prescribed pretrial detention without probable cause. See
+Stewart v. Abraham,
+275 F.3d 220, 225-26
+(3d Cir. 2001) (no abstention for “rearrest” policy implemented despite magistrates’ denials of probable cause);
+Fernandez v. Trias Monge,
+586 F.2d 848, 851-53
+(1st Cir. 1978) (rejecting abstention in the face of a law requiring juvenile detentions without probable cause). The Sixth Circuit’s decision in
+Habich v. City of Dearborn
+is inapposite because, as the defendant city conceded, the plaintiff there could not assert any of her constitutional claims in the course of a wholly distinct local administrative matter.
+331 F.3d 524, 530-32
+(6th Cir. 2003). Without any available state law remedy,
+Younger
+did not apply.
+*Id.*
+36
+Second, the plaintiffs, the district court, and Judge Southwick fix talismanic significance on one line in one Supreme Court case:
+“[Younger]
+materially presupposes the opportunity to raise and have timely decided by a competent state tribunal the federal issues involved.”
+Gibson,
+411 U.S. at 577
+,
+93 S. Ct. at 1697
+. They would infer that
+timeliness
+of state remedies is required to prevent
+Younger
+abstention. But
+Gibson
+did not find an exception to
+Younger
+because of untimely state remedies. Instead, the case represents an exception to abstention predicated on the bias of a state administrative tribunal. In context, the quoted sentence reiterated that
+Younger
+contemplated alternative mechanisms for raising federal claims in ongoing state proceedings before a
+competent
+state tribunal. See
+id.;
+see also
+Juidice,
+430 U.S. at 337
+,
+97 S. Ct. at 1218
+(“Appellees need be accorded only an opportunity to fairly pursue their constitutional claims in the ongoing state proceedings.” (citing
+Gibson)).
+More to the point, neither the plaintiffs nor the district court nor Judge Southwick cite a single case in which the alleged untimeliness of state remedies rendered
+Younger
+abstention inapplicable. The reason for this seems plain:
+Younger
+holds that “the cost, anxiety, and inconvenience of having to defend against a single criminal prosecution” cannot amount to irreparable injury. 401 U.S. at 46, 91 S. Ct. at 751. A few years after
+Gibson,
+the Supreme Court clarified that state remedies are inadequate only where “state law clearly bars the interposition of the constitutional claims.”
+Moore,
+442 U.S. at 425
+-
+*633
+26,
+99 S. Ct. 2371
+(emphasis added);
+see also Pennzoil Co. v. Texaco, Inc.,
+481 U.S. 1, 14
+,
+107 S. Ct. 1519, 1528
+,
+95 L.Ed.2d 1
+(1987);
+J.B. ex rel. Hart v. Valdez,
+186 F.3d 1280, 1292
+(10th Cir. 1999). Even more specifically, the Court holds that arguments about delay and timeliness pertain not to the adequacy of a state proceeding, but rather to “conventional claims of bad faith,” a well-established exception to
+Younger
+abstention.
+Moore,
+442 U.S. at 432
+,
+99 S. Ct. at 2382
+. Here, plaintiffs do not allege bad faith. And it bears repeating that Texas state court procedures do not clearly bar the raising of federal claims regarding bail because Texas requires that bail be set individually in each case rather than on a mechanical, unalterable basis.
+TEX. CODE CRIM. P. art. 17.15(a).
+Plaintiffs' broadside against all the available state remedies ultimately rests on the incorrect assumption that each moment in erroneous pretrial detention is a constitutional violation. But this case does not present the situation that arose in
+Gerstein
+,
+where preliminary detention could occur without any judicial finding of probable cause and without legal recourse. An order for cash bail accompanies a judicial determination of probable cause, which means that the defendant has presumably violated the criminal law. At that point, the question becomes how to balance the interests of the defendant in being released pending trial against society's need to enforce the law, protect innocent citizens, and secure attendance at court proceedings.
+See, e.g., TEX. CODE CRIM. P. art. 17.15(a).
+Certainly, any kind of error in assessing excessive bail is lamentable, whether it pertains to the defendant's criminal history, the nature of the instant charge, the protection of potential victims, or his ability to pay cash bail. Even more unfortunate is the plight of a person unconstitutionally convicted who remains incarcerated pending the outcome of appeal or postconviction remedies; yet that is precisely what
+Younger
+held despite the “untimeliness” of the state criminal process. The gist of
+Younger's test
+for availability, however, lies in the fact that errors can be rectified according to state law, not that they must be rectified virtually immediately.
+2. Mootness
+The preceding discussion suffices to explain why federal courts must abstain from invoking equity to interfere with ongoing state criminal proceedings where plaintiffs have adequate opportunities to raise constitutional issues. A coequal ground for dismissing this case is mootness. The substantial changes made by the Texas legislature to procedures for assessing bail have been outlined above. S.B. 6 was enacted after the initial panel decision in this case and pending our en banc review. Referencing these changes on remand from the en banc court, the district court analyzed mootness as follows:
+There is more than one way to ensure that a bail system upholds due process rights. Texas has chosen its way, and Plaintiffs are not entitled to have this Court immediately intervene to tinker with the rules that the Legislature has just recently enacted. Accordingly, the Court holds that Plaintiffs' request for injunctive relief should be dismissed as moot.
+Accord
+[13C WRIGHT & MILLER], FEDERAL PRACTICE AND PROCEDURE [§ 3533.6], at Supp. 73 ("A challenge to the validity of a new enactment, however, may be deferred to later litigation when the new enactment is amended while an appeal is pending and the record does not support adjudication as to the new enactment.") (citing
+*Am. Charities for Reas. Fund. Reg., Inc. v. O'Ban-
+*634
+non,
+909 F.3d 329, 332-34
+(10th Cir. 2018)).
+37
+We substantially agree with the district court's analysis and add in support our previous en banc decision in
+Pugh v. Rainwater,
+572 F.2d 1053
+(5th Cir. 1978) (en banc). Like this case,
+Pugh
+addressed new bail legislation in Florida enacted during the pendency of the case on appeal. A panel of the Fifth Circuit held the new bail rules unconstitutional as "wealth-based" "discrimination."
+Pugh v. Rainwater,
+557 F.2d 1189, 1198, 1201-02
+(5th Cir. 1977),
+reversed en banc,
+572 F.2d 1053
+(5th Cir. 1978). The en banc court found the new law not facially unconstitutional and dismissed the case for mootness. The court considered plaintiffs' arguments against the operation of state bail procedures to be an as-applied challenge. But the evidence supporting that claim predated the new law. Consequently, "[a]s an attack on the Florida procedures which existed as of the time of trial, the case has lost its character as a present, live controversy and is therefore moot."
+Pugh,
+572 F.2d at 1058
+.
+We are not bound by
+Pugh,
+but the resolution of that identical dispute is compelling. To rule on the status of S.B. 6 and its procedures at this point, based on evidence largely generated during proceedings that occurred pre-amendment, would constitute no more than an advisory opinion. Under Article III of the Constitution, federal courts may adjudicate only "actual, ongoing controversies."
+Honig v. Doe,
+484 U.S. 305, 317
+,
+108 S. Ct. 592, 601
+,
+98 L.Ed.2d 686
+(1988). That the named plaintiffs have not been subject to bail proceedings since years before the advent of S.B. 6 calls into question their ability to pursue this litigation for ongoing injunctive relief as injured parties, much less class representatives. And although the plaintiffs submitted some kind of video evidence purporting to demonstrate deficient proceedings in the immediate wake of the new law, we agree with the district court's statement that "there is minimal evidence in the record reflecting what actually happens in Dallas County after the effective date of S.B. 6." In sum, the case is moot because "the issues presented are no longer 'live' or the parties lack a legally cognizable interest in the outcome."
+Already, LLC v. Nike, Inc.,
+568 U.S. 85, 91
+,
+133 S. Ct. 721
+,
+184 L.Ed.2d 553
+(2013) (internal quotation omitted). Thus, even if federal courts were not compelled by
+Younger
+and
+O'Shea
+to abstain, the present controversy must be considered moot.
+Plaintiffs challenge mootness in light of two Supreme Court cases. Neither is helpful to plaintiffs. One of these stated that a change in the law during litigation does not moot a claim unless it "completely and irrevocably eradicated the effects of the alleged violation."
+Los Angeles Cnty. v. Davis,
+440 U.S. 625, 631
+,
+99 S. Ct. 1379, 1383
+,
+59 L.Ed.2d 642
+(1979).
+Davis
+recited the importance of completely eradicating the "effects of the alleged violation" where the question was mootness owing to the city's voluntary cessation of racially discriminatory practices. As a general rule, voluntary cessation of illegal practices does not render a case moot. See
+id.
+On the facts before it, the Court held that the case had become moot under the high standard for voluntary cessation. Voluntary cessation is not involved here. More recently, the Supreme Court disclaimed mootness unless the new law affords plaintiffs "the precise relief . . . requested in the prayer for relief in their complaint."
+*New York
+*635
+State Rifle & Pistol Ass'n v. City of New York,
+— U.S. —,
+140 S. Ct. 1525, 1526
+,
+206 L.Ed.2d 798
+(2020) (per curiam). That case actually favors the defendants, as it held that the controversy before the Supreme Court became moot due to New York City's amendment of its ordinance "[a]fter we granted certiorari."
+Id.
+This suggests that this court was exactly right in
+Pugh.
+38
+According to the plaintiffs, their complaint is not moot because it is essentially unrelated to the changes made by the Texas legislature. Dallas County's bail practices allegedly remain unconstitutional irrespective of S.B. 6 and irrespective of the existence of bail schedules. Plaintiffs argue that they seek relief
+"beyond
+what
+ODonnell
+held to be required," such that the legislature's adoption of measures originally required by
+ODonnell
+fails to assuage their demands for on-the-record hearings and detailed factfindings that prove in each bail proceeding whether pretrial "detention is necessary to further any state interest." This argument is incoherent. The overhaul accomplished by S.B. 6 specifically requires, within 48 hours of arrest, a bail decision reflecting individual consideration of the relevant Article 17.15(a) statutory factors and "imposition of] the least restrictive conditions" that will "reasonably ensure the defendant's appearance in court as required and the safety of the community, law enforcement, and the victim of the alleged offense."
+*TEX. CODE CRIM. P. art. 17.028(a), (b).*
+39
+The crux of this case is now whether the new state law, if applied assiduously by Dallas County magistrates, measures up to plaintiffs' proffered constitutional minima.
+40
+S.B. 6 is heavily procedural in nature, just like the alleged claims of these plaintiffs. Thus, both the provisions of S.B. 6 and their implementation are alleged to raise constitutional issues beyond the scope of this case and the circumstances of the plaintiffs who filed it. The case is moot.
+41
+CONCLUSION
+Exercising our discretion to review both justiciability issues following remand, we hold that
+Younger v. Harris
+and its progeny required the district court to abstain; that the
+ODonnell I
+decision to the contrary is overruled; and that the case is moot by virtue of intervening state law.
+*636
+We REMAND with instructions to DISMISS.
+Judge Ho concurs in the court's ruling on abstention only, and not in the court's ruling on mootness. Judge Oldham is recused and did not participate. Judge Douglas was not a member of the court when this case was submitted to the court en banc and did not participate in this decision.
+See, e.g., H.C. v. Chudzik,
+No. 5:22-cv-1588 (E.D. Pa. Apr. 25, 2022), ECF No. 1;
+The Bail Project, Inc. v. Comm'r, Ind. Dep't of Ins.,
+No. 1:22-cv-862 (S.D. Ind. May 4, 2022), ECF No. 1;
+Allison v. Allen,
+No. 1:19-cv-01126 (M.D.N.C. Nov. 12, 2019), ECF No. 1;
+Ross v. Blount,
+No. 2:19-cv-11076 (E.D. Mich. Apr. 14, 2019), ECF No. 1.
+We held that district and county court at law judges are protected by state sovereign immunity in promulgating bail bond schedules and that plaintiffs lacked standing to sue them on that basis.
+ODonnell I's
+contrary conclusions regarding county court at law judges were overruled.
+Daves v. Dallas Cnty.,
+22 F.4th 522, 540, 544
+(5th Cir. 2022) (en banc).
+The en banc decision did not resolve whether the Dallas County Sheriff and Dallas County are proper defendants, and it clarified that because only declaratory relief was issued by the district court against the magistrate judges, they did not appeal, and we issued no decision as to them.
+Id.
+at 545
+.
+The defendants have preserved the issue of abstention throughout this litigation.
+It bears noting that Texas law at the time this suit was filed plainly required bail decisions to rest on a number of factors, including,
+inter alia,
+the nature of the offense, the "future safety of a victim," the detainee's "ability to make bail," and a proscription against using bail "to make it an instrument of oppression." TEX. CODE CRIM. P. art. 17.15 (1993).
+The court upheld plaintiffs' procedural due process and equal protection claims but denied claims sounding in substantive due process.
+Among other things, S.B. 6 requires "individualized consideration of all circumstances" and all statutory factors within 48 hours of arrest.
+TEX. CODE CRIM. P. art. 17.028(a).
+The magistrate must "impose the least restrictive conditions" necessary to "reasonably ensure the defendant's appearance in court" considering the safety of "the community, law enforcement, and the victim of the alleged offense."
+Id.
+art. 17.028(b). A financial affidavit is required to be provided for each arrestee charged with an offense punishable as a Class B misdemeanor or higher and who is unable to provide the amount of bail required by a schedule or judicial order.
+Id.
+art. 17.028(f). Any defendant who completes a financial affidavit and cannot pay the amount of bail is entitled to a "prompt review . . . on the bail amount."
+Id.
+art. 17.028(h). If the magistrate does not lower the bail for that defendant, the magistrate must make written factfindings.
+Id.
+See
+Steel Co. v. Citizens for Better Env't,
+523 U.S. 83, 93-95
+,
+118 S. Ct. 1003, 1012-13
+,
+140 L.Ed.2d 210
+(1998).
+Sinochem Int'l v. Malaysia Int'l Shipping,
+549 U.S. 422, 431
+,
+127 S. Ct. 1184, 1191
+,
+167 L.Ed.2d 15
+(2007) (quoting
+Ruhrgas AG v. Marathon Oil Co.,
+526 U.S. 574, 584
+,
+119 S. Ct. 1563, 1570
+,
+143 L.Ed.2d 760
+(1999)).
+In the
+ODonnell
+case, for instance, the federal monitor for Harris County has determined "errors" made by judicial officers in setting bail and identified "violations" of the federal consent decree. See, e.g.,
+Fourth Six-Month Monitor Report, ODonnell v. Harris County,
+4:16-cv-1414 (S.D. Tex. Mar. 3, 2022), ECF No. 732-1 at 15-18.
+See, e.g.,
+Henry J. Friendly, Is Innocence Irrelevant? Collateral Attack on Criminal Judgments,
+38 U. Chi. L. Rev. 142
+(1970);
+HENRY J. FRIENDLY, FEDERAL JURISDICTION: A GENERAL VIEW
+15-54 (1973).
+Technically,
+Younger
+was decided along with five companion cases:
+Samuels v. Mackell,
+401 U.S. 66
+,
+91 S. Ct. 764
+,
+27 L.Ed.2d 688
+(1971);
+Boyle v. Landry,
+401 U.S. 77
+,
+91 S. Ct. 758
+,
+27 L.Ed.2d 696
+(1971);
+Perez v. Ledesma,
+401 U.S. 82
+,
+91 S. Ct. 674
+,
+27 L.Ed.2d 701
+(1971);
+Dyson v. Stein,
+401 U.S. 200
+,
+91 S. Ct. 769
+,
+27 L.Ed.2d 781
+(1971);
+Byrne v. Karalexis,
+401 U.S. 216
+,
+91 S. Ct. 777
+,
+27 L.Ed.2d 792
+(1971),
+The Court distinguished cases filed under the doctrine of
+Ex parte Young,
+209 U.S. 123
+,
+28 S. Ct. 441
+,
+52 L.Ed. 714
+(1908), because, "when absolutely necessary for the protection of constitutional rights," "under extraordinary circumstances, where the danger of irreparable loss is both great and immediate," federal courts may enjoin
+potential
+state prosecutions.
+Younger,
+401 U.S. at 45
+,
+91 S. Ct. at 751
+(quoting
+Fenner v. Boykin,
+271 U.S. 240, 243-44
+,
+46 S. Ct. 492, 493
+,
+70 L.Ed. 927
+(1926)).
+"There is no more controversial, or more quickly changing, doctrine in the federal courts today than the doctrine of 'Our Federalism,' which teaches that federal courts must refrain from hearing constitutional challenges to state action under certain circumstances in which federal action is regarded as an improper intrusion on the right of a state to enforce its laws in its own courts." 17B CHARLES ALAN WRIGHT, ARTHUR R. MILLER & VIKRAM D. AMAR, FEDERAL PRACTICE & PROCEDURE § 4251 (3d ed.) (April 2022 Update) (footnotes omitted).
+See, e.g.,
+Samuels,
+401 U.S. 66
+,
+91 S. Ct. 764
+,
+27 L.Ed.2d 688
+(extending
+Younger
+,
+in the state criminal prosecution context, to actions seeking declaratory relief);
+Huffman v. Pursue, Ltd.,
+420 U.S. 592
+,
+95 S. Ct. 1200
+,
+43 L.Ed.2d 482
+(1975) (extending
+Younger
+to civil proceedings in which important state interests are involved);
+Kugler v. Helfant,
+421 U.S. 117
+,
+95 S. Ct. 1524
+,
+44 L.Ed.2d 15
+(1975) (prohibiting federal court intervention in state criminal proceedings to suppress illegally obtained evidence);
+Juidice v. Vail,
+430 U.S. 327
+,
+97 S. Ct. 1211
+,
+51 L.Ed.2d 376
+(1977) (ex-tending
+Younger
+to state civil contempt procedures);
+Trainor v. Hernandez,
+431 U.S. 434
+,
+97 S. Ct. 1911
+,
+52 L.Ed.2d 486
+(1977) (extending
+Younger
+to state civil enforcement proceedings);
+Moore v. Sims,
+442 U.S. 415
+,
+99 S. Ct. 2371
+,
+60 L.Ed.2d 994
+(1979) (extending
+Younger
+to state child welfare proceedings);
+Middlesex Cnty. Ethics Comm. v. Garden State Bar Ass'n,
+457 U.S. 423
+,
+102 S. Ct. 2515
+,
+73 L.Ed.2d 116
+(1982)
+(Younger
+applied to attorney discipline proceeding);
+Pennzoil Co. v. Texaco, Inc.,
+481 U.S. 1
+,
+107 S. Ct. 1519
+,
+95 L.Ed.2d 1
+(1987) (extending
+Younger
+to prevent federal court interference with the posting of bond pending appeal).
+Further, although none is applicable here, there are three exceptions to
+Younger
+:
+"(1) the state court proceeding was brought in bad faith or with the purpose of harassing the federal plaintiff, (2) the state statute is 'flagrantly and patently violative of express constitutional prohibitions in every clause, sentence, and paragraph, and in whatever manner and against whomever an effort might be made to apply it,' or (3) application of the doctrine was waived."
+Tex. Ass'n of Bus.,
+388 F.3d at 519
+(quoting
+Younger,
+401 U.S. at 53-54
+,
+91 S. Ct. at 755
+),
+Judge Southwick's solo opinion purports to be agnostic on whether
+Younger
+abstention ought to apply to constitutional challenges to bail bond procedures, which he considers somehow severable from a state's overall criminal process. In light of that threshold ambiguity, it seems unnecessary to discuss his lengthy
+arguendo
+reasoning as to why
+Younger
+should not apply in this case. Suffice it to say, first, that categorically excluding from the ambit of
+Younger
+abstention (other abstention prerequisites being present) constitutional claims involving bits and pieces of the criminal process, e.g., bail bonding or public defenders appointments, is fundamentally at odds with comity and federalism. In addition, the remainder of this opinion explains why Judge Southwick's
+arguendo
+assertions denying application of
+Younger
+here are in error: A federal equitable remedy for allegedly unconstitutional bail bond procedures would seriously interfere with ongoing criminal proceedings. And requiring "timeliness" of bail bond review to forestall abstention is not supported by any
+Younger
+precedent, is contradicted by
+O'Shea
+and other precedent, and is contraindicated by a multitude of available, adequate Texas procedures.
+Note the procedural similarity between
+O'Shea
+and this case: standing was at issue as well as
+Younger
+abstention.
+Judge Southwick avers that the proposed injunction in
+O'Shea
+seems far broader than whatever relief might be ordered in this case. His surmise is contradicted by the actual injunction ordered in
+ODonnell I
+and copied by the district court here, and by the plaintiffs' continued insistence on monitoring the details of bail bond procedures, i.e., adversary hearings, written factfindings, and the enforcement of a presumption against cash bail.
+In Judge Southwick's view, the en banc decision in
+Pugh v. Rainwater,
+572 F.2d 1053
+(5th Cir. 1978) (en banc), is our court's "last word" on
+Younger
+although it does not mention
+Younger
+.
+Besides the obvious paradox, which probably arises from the litigation relationship between
+Gerstein
+and
+Pugh,
+that view is counterintuitive because two of the judges who sat on the
+Pugh
+en banc court joined in
+Tarter
+.
+It is also irrelevant, because
+Pugh,
+if it represented a decision not to abstain, was superseded by
+O'Shea
+,
+which bound the
+Tarter
+panel.
+The plaintiffs in
+ODonnell I
+conceded that the second prong of
+Younger
+is met. Indeed, states have a vital interest in regulating their pretrial criminal procedures including assessment of bail bonds. See
+Pugh,
+572 F.2d at 1056
+(holding that a state has "a compelling interest in assuring the presence at trial of persons charged with crime"); see also
+Stack v. Boyle,
+342 U.S. 1, 4
+,
+72 S. Ct. 1, 3
+,
+96 L.Ed. 3
+(1951) ("The right to release before trial is conditioned upon the accused's giving adequate assurance that he will stand trial and submit to sentence if found guilty.").
+Gerstein's
+footnote nine states, "The District Court correctly held that respondents' claim for relief was not barred by the equitable restrictions on federal intervention in state prosecutions,
+Younger v. Harris,
+401 U.S. 37
+,
+91 S. Ct. 746
+,
+27 L.Ed.2d 669
+(1971). The injunction was not directed at the state prosecutions as such, but only at the legality of pretrial detention without a judicial hearing, an issue that could not be raised in defense of the criminal prosecution. The order to hold preliminary hearings could not prejudice the conduct of the trial on the merits."
+Gerstein,
+420 U.S. at 108
+n.9, 95 S. Ct. at 860 n.9 (citing
+Conover v. Montemuro,
+477 F.2d 1073, 1082
+(3d Cir. 1972);
+Perez,
+401 U.S. 82
+,
+91 S. Ct. 674
+,
+27 L.Ed.2d 701
+;
+Stefanelli v. Minard,
+342 U.S. 117
+,
+72 S. Ct. 118
+,
+96 L.Ed. 138
+(1951)).
+Further, "[t]he assurance that a defendant who has been indicted for a crime be present to stand his state trial and be sentenced if convicted is patently of prime concern to the state."
+Id.
+Id.
+at 406.
+See
+Huffman,
+420 U.S. 592
+,
+95 S. Ct. 1200
+,
+43 L.Ed.2d 482
+;
+Schlesinger v. Councilman,
+420 U.S. 738
+,
+95 S. Ct. 1300
+,
+43 L.Ed.2d 591
+(1975).
+In
+Middlesex County,
+the Court stated that in
+Gerstein
+,
+"the issue of the legality of a pretrial detention could not be raised in defense of a criminal prosecution."
+457 U.S. at 436
+n.14,
+102 S. Ct. at 2523
+n. 14 (emphasis added).
+Plaintiffs argue that because
+Younger's
+third prong requires that there be an adequate opportunity in the state proceedings to raise constitutional challenges, collateral proceedings like habeas cannot, by definition, qualify as adequate. This is refuted by
+O'Shea
+,
+which specifically referenced the availability of state postconviction collateral review as constituting an adequate opportunity.
+414 U.S. at 502
+,
+94 S. Ct. at 679
+;
+see also Tex. Ass'n of Bus.,
+388 F.3d at 521
+(referencing
+mandamus
+as an adequate opportunity to raise constitutional challenges).
+Ex parte Gomez
+is cited by plaintiffs for the proposition that Texas habeas courts will not review “procedural issues” related to bail.
+2022 WL 2720459
+, at *5-6 (considering the procedural issue of the appointment of counsel at a bail hearing). But in that habeas case, the court adjudicated a defendant's challenge to his bail, which entailed review of the relevant factors, including ability to pay. That constitutes an adequate opportunity.
+See O'Shea,
+414 U.S. at 502
+,
+94 S. Ct. at 679
+.
+The district court in
+Daves
+implemented the same reporting requirement authorized in
+ODonnell I.
+In fact, in their supplemental briefing, plaintiffs' claims for relief including on-the-record hearings and detailed factual opinions concerning bail determinations reify how far federal courts would have to intrude into daily magistrate practices.
+In line with Judge Southwick's agnosticism about abstention, he does not seem to disagree with overruling
+ODonnell I.
+For those concerned that no final federal remedy is available, please recall that the relevant Supreme Court decisions prohibiting incarceration of indigent defendants for their inability to pay post-conviction fines arose, respectively, from direct appeal
+(Williams v. Illinois,
+399 U.S. 235
+,
+90 S. Ct. 2018
+,
+26 L.Ed.2d 586
+(1970)) and state habeas
+(Tate v. Short,
+401 U.S. 395
+,
+91 S. Ct. 668
+,
+28 L.Ed.2d 130
+(1971)). Indeed,
+Tate's
+ruling issued only a week after
+Younger
+itself.
+Pace
+the
+Walker
+court,
+Wright & Miller's
+long and detailed section on
+Younger
+abstention nowhere implies that the doctrine has become "disfavored" and the paper supplements continue to cite cases applying
+Younger
+.
+See generally §§ 4251-55.
+See
+Walker,
+901 F.3d at 1255
+("Walker
+does not ask for the sort of pervasive federal court supervision of State criminal proceedings that was at issue in
+O'Shea.").
+Notably, the district court injunction contained no ongoing reporting or supervisory components. See
+Walker v. City of Calhoun,
+No. 4:15-CV-0170,
+2017 WL 2794064
+, at *4-5 (N.D. Ga.
+June 16, 2017), vacated,
+901 F.3d 1245
+(11th Cir. 2018).
+A recent Eleventh Circuit decision also rejected a challenge to bail bond procedures but of course followed
+Walker on Younger
+abstention. See
+Schultz v. Alabama,
+42 F.4th 1298, 1312
+(11th Cir. 2022).
+Plaintiffs' citation to
+DeSario v. Thomas
+is misleading because, despite the court's apparently belittling
+Wallace
+(on which we rely), the court also made clear that
+Younger
+abstention is required where a plaintiff may avail himself of remedies in an ongoing state criminal proceeding.
+139 F.3d 80
+, 85, 86 n.3 (2d Cir. 1998). See also the Second Circuit's subsequent express approval of
+Wallace
+in
+Kaufman,
+466 F.3d at 86
+.
+The Tenth Circuit opinion states: "The law materially changed, fundamentally altering the issues that had been presented in district court. This change in the law renders the appeal moot."
+O'Bannon,
+909 F.3d at 332-34
+.
+Plaintiffs' attempt to shoehorn
+Pugh
+within these two cases is quite misguided. They assert that the
+Pugh
+en banc court held that "a new state rule cured the alleged violations and there was no evidence that the challenged conduct persisted." As we explained above,
+Pugh
+did no such thing in simply holding the new law facially constitutional and declaring any further challenge to be moot.
+In setting the amount of bail, the magistrate must consider: (1) the "nature of the offense"; (2) the detainee's "ability to make bail"; (3) the "future safety of a victim of the alleged offense, law enforcement, and the community"; (4) the detainee's "criminal history"; and (5) the detainee's "citizenship status."
+TEX. CODE CRIM. P. art. 17.15(a).
+If the Dallas County magistrates are not in compliance with state law, this raises issues for state courts to resolve. Pursuant to
+*Penn
+hurst State Sch. & Hosp. v. Halderman,
+federal courts may not grant injunctive relief against the defendants on the basis of state law.
+465 U.S. 89, 106, 121, 124
+,
+104 S. Ct. 900, 911, 919, 920
+,
+79 L.Ed.2d 67
+(1984).
+Plaintiffs urge the court to vacate our previous en banc decision should the case be deemed moot. In
+Daves
+(en banc), the court considered only threshold questions of justiciability, rightly recognizing that "there is no mandatory sequencing of jurisdictional issues."
+Daves,
+22 F.4th at 532
+(quoting
+Sinochem,
+549 U.S. at 431
+,
+127 S. Ct. at 1191
+). Here, we resolve additional threshold questions—those of abstention and mootness—without reaching the merits. Vacatur of the previous en banc decision is unwarranted.

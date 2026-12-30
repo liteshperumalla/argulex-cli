@@ -1,0 +1,65 @@
+{
+  "absolute_url": "/opinion/4382936/duane-buck-v-william-stephens-director/",
+  "attorney": "Christina A. Swarns, Director, NAACP, Legal Defense & Educational Fund, Incorporated, Samuel Spital, Holland & Knight, New York, NY, Katherine Cooper Black, Staff Attorney, Texas Defender Service, Houston, TX, for Petitioner-Appellant., Fredericka Searle Sargent, Assistant Attorney General, Office of the Attorney General, Criminal Appeals Division, Austin, TX, for Respondent-Appellee.",
+  "caseName": "Duane Buck v. William Stephens, Director",
+  "caseNameFull": "Duane Edward BUCK, Petitioner-Appellant, v. Lorie DAVIS, Director, Texas Department of Criminal Justice, Correctional Institutions Division, Respondent-Appellee",
+  "citation": [
+    "865 F.3d 215",
+    "2017 WL 1360773"
+  ],
+  "citeCount": 0,
+  "cluster_id": 4382936,
+  "court": "Court of Appeals for the Fifth Circuit",
+  "court_citation_string": "5th Cir.",
+  "court_id": "ca5",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2017-04-13",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "14-70030",
+  "docket_id": 4684749,
+  "judge": "Smith, Owen, Haynes",
+  "lexisCite": "",
+  "meta": {
+    "timestamp": "2024-12-05T20:26:07.633058Z",
+    "date_created": "2017-04-13T18:00:42.266858Z",
+    "score": {
+      "bm25": 13.79659
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [],
+      "download_url": "http://www.ca5.uscourts.gov/opinions/pub/14/14-70030-CV0.pdf",
+      "id": 4160189,
+      "joined_by_ids": [],
+      "local_path": "pdf/2017/04/13/duane_buck_v._william_stephens_director.pdf",
+      "meta": {
+        "timestamp": "2025-10-25T14:39:33.339035Z",
+        "date_created": "2017-04-13T18:00:42.272446Z"
+      },
+      "ordering_key": null,
+      "per_curiam": false,
+      "sha1": "fec8d6a93ce068f29aff485498cb1669791851f0",
+      "snippet": "\n\n\n  ON REMAND FROM THE SUPREME COURT OF THE UNITED STATES\n \n\n  PER CURIAM:\n \n\n  This court denied a certificate of appeal-ability (\u201cCOA\u201d) to review the denial of petitioner Duane Buck\u2019s motion, filed per Federal Rule of Civil Procedure 60(b)(6), claiming violation of his Sixth Amendment right to effective assistance of counsel.\n  \n   Buck v. Stephens,\n  \n  623 Fe",
+      "type": "combined-opinion"
+    }
+  ],
+  "panel_ids": [],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    4160189
+  ],
+  "source": "CU",
+  "status": "Published",
+  "suitNature": "Death Penalty w/ Counsel",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:ca5 filed_after:2015-01-01"
+}

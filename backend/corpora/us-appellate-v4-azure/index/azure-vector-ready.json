@@ -1,0 +1,8 @@
+{
+  "vector_index": "argulex-us-appellate-v4-azure-vec-3eea20e9",
+  "keyword_index": "argulex-us-appellate-v3",
+  "search_host": "argulex-index.search.windows.net",
+  "passage_digest": "3eea20e9edf9f5303cfb58faa03a51bf0634d00e7083725b8a21fa95ddcf2862",
+  "dimensions": 512,
+  "passage_count": 12840
+}

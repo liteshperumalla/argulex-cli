@@ -1,0 +1,68 @@
+{
+  "absolute_url": "/opinion/8431204/habeas-corpus-res-ctr-v-dept-of-justice/",
+  "attorney": "",
+  "caseName": "Habeas Corpus Res. Ctr. v. Dep't of Justice",
+  "caseNameFull": "HABEAS CORPUS RESOURCE CENTER v. DEPARTMENT OF JUSTICE",
+  "citation": [
+    "137 S. Ct. 1338",
+    "197 L. Ed. 2d 519",
+    "85 U.S.L.W. 3439",
+    "2017 WL 120939",
+    "2017 U.S. LEXIS 1871"
+  ],
+  "citeCount": 0,
+  "cluster_id": 8431204,
+  "court": "Supreme Court of the United States",
+  "court_citation_string": "SCOTUS",
+  "court_id": "scotus",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2017-03-20",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "No. 16\u2013880.",
+  "docket_id": 65627673,
+  "judge": "",
+  "lexisCite": "2017 U.S. LEXIS 1871",
+  "meta": {
+    "timestamp": "2024-06-22T19:09:51.205602Z",
+    "date_created": "2022-10-24T22:42:12.325950Z",
+    "score": {
+      "bm25": 219.37105
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [],
+      "download_url": null,
+      "id": 8401561,
+      "joined_by_ids": [],
+      "local_path": null,
+      "meta": {
+        "timestamp": "2024-06-25T03:48:22.595836Z",
+        "date_created": "2022-10-24T22:42:12.394999Z"
+      },
+      "ordering_key": null,
+      "per_curiam": false,
+      "sha1": "",
+      "snippet": "Petition for writ of certiorari to the United States Court of Appeals for the Ninth Circuit denied.",
+      "type": "lead-opinion"
+    }
+  ],
+  "panel_ids": [],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    8401561
+  ],
+  "source": "U",
+  "status": "Published",
+  "suitNature": "",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:scotus filed_after:2015-01-01"
+}

@@ -1,0 +1,68 @@
+{
+  "absolute_url": "/opinion/8697891/sharbutt-v-vasquez/",
+  "attorney": "Jimmy Lee Sharbutt, Pro Se, Beaumont, TX., Bradley Elliot Visosky, Assistant U.S. Attorney, Plano, TX, Traci Lynne Kenner, Assistant U.S. Attorney",
+  "caseName": "Sharbutt v. Vasquez",
+  "caseNameFull": "Jimmy Lee SHARBUTT v. N. VASQUEZ, Warden",
+  "citation": [
+    "669 F. App'x 707"
+  ],
+  "citeCount": 0,
+  "cluster_id": 8697891,
+  "court": "Court of Appeals for the Fifth Circuit",
+  "court_citation_string": "5th Cir.",
+  "court_id": "ca5",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2016-10-18",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "No. 14-40925 Summary Calendar",
+  "docket_id": 65963356,
+  "judge": "Elrod, Smith, Wiener",
+  "lexisCite": "",
+  "meta": {
+    "timestamp": "2024-06-22T20:59:47.374566Z",
+    "date_created": "2022-11-25T05:08:06.804317Z",
+    "score": {
+      "bm25": 14.176386
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [
+        2792643,
+        8396581,
+        9824286
+      ],
+      "download_url": null,
+      "id": 8681013,
+      "joined_by_ids": [],
+      "local_path": null,
+      "meta": {
+        "timestamp": "2025-10-23T18:18:41.483454Z",
+        "date_created": "2022-11-25T05:08:06.808383Z"
+      },
+      "ordering_key": null,
+      "per_curiam": false,
+      "sha1": "",
+      "snippet": "\nON REMAND FROM THE SUPREME COURT OF THE UNITED STATES\nPER CURIAM: *\nThis court affirmed the denial of Jimmy Sharbutt\u2019s petition for habeas corpus relief under 28 U.S.C. \u00a7 2241. Sharbutt v. Vasquez, 600 Fed.Appx. 251 (5th Cir. 2016) (per curiam). The Supreme Court vacated and remanded \u201cfor further consideration in light of\" Mathis v. United States, \u2014 U.S. \u2014, 1",
+      "type": "lead-opinion"
+    }
+  ],
+  "panel_ids": [],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    8681013
+  ],
+  "source": "U",
+  "status": "Published",
+  "suitNature": "",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:ca5 filed_after:2015-01-01"
+}

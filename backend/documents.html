@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ArguLex · Document review</title>
+<style>
+:root { font: 16px/1.55 system-ui, sans-serif; color:#172b30; background:#f5f4ee; }
+* { box-sizing: border-box; }
+[hidden] { display:none !important; }
+body { margin:0; }
+header { padding:1.2rem max(1.25rem, calc((100vw - 70rem)/2)); background:#132b30; color:white; display:flex; align-items:center; gap:1.5rem; }
+header strong { font-size:1.25rem; }
+header a { color:#fff; }
+main { max-width:72.5rem; margin:auto; padding:2.25rem 1.25rem; }
+h1 { font:2.5rem Georgia,serif; margin:0 0 .8rem; }
+h2 { font-size:1.15rem; }
+form, article { background:#fff; border:1px solid #d8dfda; border-radius:.75rem; padding:1.25rem; margin-bottom:1rem; }
+label { display:block; margin:.8rem 0 .4rem; font-weight:650; }
+input,select,button,textarea { font:inherit; max-width:100%; }
+select,button { padding:.45rem .8rem; border:1px solid #1b4d45; border-radius:.4rem; }
+button { background:#1b4d45; color:#fff; cursor:pointer; margin-top:.8rem; }
+button:disabled { opacity:.65; }
+textarea { display:block; width:100%; min-height:8rem; padding:.6rem; border:1px solid #8b9e98; border-radius:.4rem; resize:vertical; }
+pre { white-space:pre-wrap; overflow-wrap:anywhere; font:inherit; }
+table { border-collapse:collapse; width:100%; overflow-wrap:anywhere; table-layout:fixed; }
+td { border:1px solid #d8dfda; padding:.4rem; vertical-align:top; }
+.notice { background:#f5f4ee; border-left:3px solid #b3c4bd; padding:.5rem .75rem; }
+</style>
+<header><strong>ArguLex</strong><a href="/app">Case research</a><span aria-current="page">Document review</span> <div id="auth-controls" style="display:inline-block;margin-left:auto" hidden><form style="background:transparent;border:0;padding:0;margin:0" method="post" action="/auth/logout"><button type="submit" style="margin:0">Sign out</button></form></div></header>
+<main>
+<h1>Document review</h1>
+<form id="review">
+  <label for="pdf">Legal PDF (up to 4 MB)</label>
+  <input id="pdf" type="file" accept="application/pdf,.pdf" required>
+  <label for="mode">Extraction method</label>
+  <select id="mode">
+    <option value="local">Local PDF text · up to 30 pages</option>
+    <option value="azure">Azure OCR and layout · up to 2 pages</option>
+  </select>
+  <p class="notice" id="notice">Local extraction stays on the ArguLex server. Scanned pages may have no text.</p>
+  <label id="consentLabel" hidden><input id="consent" type="checkbox"> I authorize sending this PDF to Azure for analysis. Use only public or non-confidential test documents.</label>
+  <button id="extract">Extract document</button>
+</form>
+<p id="status" role="status"></p>
+<section id="results" aria-label="Extracted document"></section>
+<form id="archiveForm">
+  <h2>Private pilot archive</h2>
+  <p class="notice">Optional. Store only public or synthetic test PDFs. The selected file is uploaded separately to Azure Blob Storage and may incur storage charges. Extracting a PDF does not archive it.</p>
+  <label for="archiveFile">PDF to archive (up to 4 MB)</label>
+  <input id="archiveFile" type="file" accept="application/pdf,.pdf" required>
+  <label><input id="archiveConsent" type="checkbox" required> I authorize storing this public or synthetic PDF in Azure.</label>
+  <button id="archiveSave">Save to private archive</button>
+  <p id="archiveStatus" role="status"></p>
+  <label for="archiveId">Archive document ID</label>
+  <input id="archiveId" type="text" placeholder="Saved document ID" autocomplete="off">
+  <div><button id="archiveDownload" type="button">Download PDF</button> <button id="archiveDelete" type="button">Delete archived PDF</button></div>
+</form>
+<form id="languageReview">
+  <h2>Entity and privacy review</h2>
+  <label for="excerpt">Public or synthetic excerpt (up to 5,000 characters)</label>
+  <textarea id="excerpt" maxlength="5000" required placeholder="Paste non-confidential text or select a portion of a page above"></textarea>
+  <label for="task">Review method</label>
+  <select id="task">
+    <option value="pii">Detect and mask potential personal information</option>
+    <option value="entities">Identify named entities (people, organizations, places, dates)</option>
+  </select>
+  <p class="notice">The selected text is sent unredacted to Azure Language. Do not submit privileged or confidential material. Automated masking can miss information; review the result manually.</p>
+  <label><input id="languageConsent" type="checkbox" required> I authorize sending this excerpt to Azure Language.</label>
+  <button id="analyze">Review excerpt</button>
+  <p id="languageStatus" role="status"></p>
+  <section id="languageResults" aria-label="Language review results"></section>
+</form>
+</main>
+<script>
+fetch("/auth/status", {cache:"no-store"}).then(r=>r.ok?r.json():null).then(s=>{
+  if(s&&s.enabled&&s.signed_in)document.querySelector("#auth-controls").hidden=false;
+}).catch(()=>{});
+const form=document.querySelector("#review"), pdf=document.querySelector("#pdf"), mode=document.querySelector("#mode"), consent=document.querySelector("#consent"), consentLabel=document.querySelector("#consentLabel"), notice=document.querySelector("#notice"), extract=document.querySelector("#extract"), status=document.querySelector("#status"), results=document.querySelector("#results");
+mode.addEventListener("change",()=>{
+  const cloud=mode.value==="azure";
+  consent.checked=false; consent.required=cloud; consentLabel.hidden=!cloud;
+  notice.textContent=cloud?"Azure receives the full PDF in the configured resource region. The F0 pilot processes at most two pages per document.":"Local extraction stays on the ArguLex server. Scanned pages may have no text.";
+});
+function add(tag,text,parent){ const node=document.createElement(tag); node.textContent=text; parent.append(node); return node; }
+form.addEventListener("submit",async(event)=>{
+  event.preventDefault(); results.replaceChildren();
+  const file=pdf.files[0]; if(!file) return;
+  if(file.size>4000000){status.textContent="Choose a PDF of 4 MB or less.";return;}
+  const method=mode.value;
+  if(method==="azure"&&!consent.checked)return;
+  extract.disabled=pdf.disabled=mode.disabled=consent.disabled=true;
+  status.textContent=method==="azure"?"Analyzing with Azure…":"Extracting locally…";
+  try{
+    const response=await fetch("/documents/extract?mode="+method,{method:"POST",headers:{"Content-Type":"application/pdf"},body:file,cache:"no-store"});
+    const data=await response.json();
+    if(!response.ok)throw new Error(typeof data.detail==="string"?data.detail:"Document extraction failed.");
+    status.textContent=data.page_count+" pages processed by "+(data.mode==="azure"?"Azure Document Intelligence.":"local PDF extraction.")+(data.empty_pages.length?" No text on pages "+data.empty_pages.join(", ")+".":"");
+    for(const page of data.pages){
+      const article=add("article","",results);
+      add("h2","Page "+page.page,article);
+      add("pre",page.text||"No text extracted.",article);
+      if(page.text.trim()){
+        const choose=add("button","Review page text",article); choose.type="button";
+        choose.addEventListener("click",()=>{
+          if(analyze.disabled)return;
+          excerpt.value=page.text.length<=5000?page.text:"";
+          languageConsent.checked=false; languageResults.replaceChildren();
+          languageStatus.textContent=page.text.length<=5000?"Page "+page.page+" selected.":"Page "+page.page+" exceeds 5,000 characters. Select and paste a smaller excerpt.";
+          excerpt.focus();
+        });
+      }
+    }
+    for(const [index,table] of data.tables.entries()){
+      const article=add("article","",results);
+      add("h2","Table "+(index+1)+(table.pages.length?" · Page "+table.pages.join(", "):""),article);
+      const grid=add("table","",article);
+      const rows=new Map();
+      for(const cell of table.cells){
+        if(!rows.has(cell.row)) rows.set(cell.row,new Map());
+        rows.get(cell.row).set(cell.column,cell.text);
+      }
+      for(const row of [...rows.keys()].sort((a,b)=>a-b)){
+        const tr=add("tr","",grid);
+        for(const column of [...rows.get(row).keys()].sort((a,b)=>a-b))add("td",rows.get(row).get(column),tr);
+      }
+    }
+  }catch(error){status.textContent=error.message||"Document extraction failed.";}
+  finally{extract.disabled=pdf.disabled=mode.disabled=consent.disabled=false;}
+});
+const languageReview=document.querySelector("#languageReview"), excerpt=document.querySelector("#excerpt"), task=document.querySelector("#task"), languageConsent=document.querySelector("#languageConsent"), analyze=document.querySelector("#analyze"), languageStatus=document.querySelector("#languageStatus"), languageResults=document.querySelector("#languageResults");
+function clearReview(){languageConsent.checked=false; languageResults.replaceChildren(); languageStatus.textContent="";}
+excerpt.addEventListener("input",clearReview);
+task.addEventListener("change",clearReview);
+languageReview.addEventListener("submit",async(event)=>{
+  event.preventDefault(); languageResults.replaceChildren();
+  if(!languageConsent.checked)return;
+  const text=excerpt.value, selectedTask=task.value;
+  if(!text.trim()||text.length>5000){languageStatus.textContent="Enter a non-empty excerpt up to 5,000 characters.";return;}
+  analyze.disabled=excerpt.disabled=task.disabled=languageConsent.disabled=true;
+  languageStatus.textContent="Reviewing with Azure Language…";
+  try{
+    const response=await fetch("/documents/language",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({text,task:selectedTask,consent:true}),cache:"no-store"});
+    const data=await response.json();
+    if(!response.ok)throw new Error(typeof data.detail==="string"?data.detail:"Language review failed.");
+    languageStatus.textContent=data.detected_count+" potential "+(data.task==="pii"?"PII items":"entities")+" detected.";
+    if(data.task==="pii"){
+      add("h2","Masked excerpt",languageResults);
+      add("pre",data.redacted_text,languageResults);
+      for(const [category,count] of Object.entries(data.categories))add("p",category+": "+count,languageResults);
+      add("p","Review the entire text for missed identifiers. No output is certified anonymous.",languageResults);
+    }else{
+      const list=add("ul","",languageResults);
+      for(const entity of data.entities){
+        const confidence=typeof entity.confidence==="number"?" · "+Math.round(entity.confidence*100)+"% confidence":"";
+        add("li",entity.text+" — "+entity.category+(entity.type?" / "+entity.type:"")+confidence,list);
+      }
+    }
+  }catch(error){languageStatus.textContent=error.message||"Language review failed.";}
+  finally{analyze.disabled=excerpt.disabled=task.disabled=languageConsent.disabled=false;languageConsent.checked=false;}
+});
+const archiveForm=document.querySelector("#archiveForm"), archiveFile=document.querySelector("#archiveFile"), archiveConsent=document.querySelector("#archiveConsent"), archiveSave=document.querySelector("#archiveSave"), archiveStatus=document.querySelector("#archiveStatus"), archiveId=document.querySelector("#archiveId"), archiveDownload=document.querySelector("#archiveDownload"), archiveDelete=document.querySelector("#archiveDelete");
+const validArchiveId=()=>/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(archiveId.value.trim());
+function archiveBusy(busy){archiveSave.disabled=archiveFile.disabled=archiveConsent.disabled=archiveId.disabled=archiveDownload.disabled=archiveDelete.disabled=busy;}
+async function archiveError(response){const data=await response.json().catch(()=>({}));return typeof data.detail==="string"?data.detail:"Archive operation failed.";}
+archiveFile.addEventListener("change",()=>{archiveConsent.checked=false;});
+archiveForm.addEventListener("submit",async(event)=>{
+  event.preventDefault();const file=archiveFile.files[0];
+  if(!file||!archiveConsent.checked)return;
+  if(file.size>4000000){archiveStatus.textContent="Choose a PDF of 4 MB or less.";return;}
+  archiveBusy(true);archiveStatus.textContent="Saving to Azure Storage…";
+  try{
+    const response=await fetch("/documents/archive?consent=true",{method:"POST",headers:{"Content-Type":"application/pdf"},body:file,cache:"no-store"});
+    if(!response.ok)throw new Error(await archiveError(response));
+    const data=await response.json();archiveId.value=data.document_id;
+    archiveStatus.textContent="Saved "+data.page_count+" pages. Keep the document ID to download or delete this file later.";
+  }catch(error){archiveStatus.textContent=error.message||"Archive operation failed.";}
+  finally{archiveBusy(false);archiveConsent.checked=false;}
+});
+archiveDownload.addEventListener("click",async()=>{
+  if(!validArchiveId()){archiveStatus.textContent="Enter a valid document ID.";return;}
+  archiveBusy(true);archiveStatus.textContent="Downloading…";
+  try{
+    const id=archiveId.value.trim(), response=await fetch("/documents/archive/"+encodeURIComponent(id),{cache:"no-store"});
+    if(!response.ok)throw new Error(await archiveError(response));
+    const url=URL.createObjectURL(await response.blob());
+    const link=document.createElement("a");link.href=url;link.download="argulex-"+id+".pdf";
+    document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+    archiveStatus.textContent="Download requested.";
+  }catch(error){archiveStatus.textContent=error.message||"Download failed.";}
+  finally{archiveBusy(false);}
+});
+archiveDelete.addEventListener("click",async()=>{
+  if(!validArchiveId()){archiveStatus.textContent="Enter a valid document ID.";return;}
+  if(!window.confirm("Delete this archived PDF from Azure? Azure retention settings may keep a recoverable copy temporarily."))return;
+  archiveBusy(true);archiveStatus.textContent="Deleting…";
+  try{
+    const response=await fetch("/documents/archive/"+encodeURIComponent(archiveId.value.trim())+"?confirm=true",{method:"DELETE",cache:"no-store"});
+    if(!response.ok)throw new Error(await archiveError(response));
+    archiveId.value="";archiveStatus.textContent="Deleted from active storage. Azure retention settings may keep a recoverable copy.";
+  }catch(error){archiveStatus.textContent=error.message||"Deletion failed.";}
+  finally{archiveBusy(false);}
+});
+</script>

@@ -1,0 +1,16 @@
+{
+  "embedding_model": "azure-openai/text-embedding-3-small",
+  "embedding_dimensions": 512,
+  "embedding_deployment": "text-embedding-3-small",
+  "embedding_endpoint": "argulex-resource.openai.azure.com",
+  "case_count": 2000,
+  "passage_count": 12840,
+  "input_bytes": 14028818,
+  "approx_tokens": 3491845,
+  "passage_digest": "3eea20e9edf9f5303cfb58faa03a51bf0634d00e7083725b8a21fa95ddcf2862",
+  "seed": "us-appellate-v3",
+  "keyword_release": "us-appellate-v3",
+  "version": 1,
+  "index_backend": "chroma",
+  "migration_source": "us-appellate-v3"
+}

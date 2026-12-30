@@ -1,0 +1,15 @@
+**
+!Dockerfile
+!requirements-cloud.txt
+!backend/
+!backend/*.py
+!backend/*.html
+!backend/corpora/
+!backend/corpora/us-appellate-v4-azure/
+!backend/corpora/us-appellate-v4-azure/index/
+!backend/corpora/us-appellate-v4-azure/index/manifest.json
+!backend/corpora/us-appellate-v4-azure/index/azure-vector-ready.json
+!backend/corpora/us-appellate-v4-azure/opinions/
+!backend/corpora/us-appellate-v4-azure/opinions/*/
+!backend/corpora/us-appellate-v4-azure/opinions/*/data.json
+!backend/corpora/us-appellate-v4-azure/opinions/*/opinion.txt

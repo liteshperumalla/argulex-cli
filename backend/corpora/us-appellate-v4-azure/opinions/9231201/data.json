@@ -1,0 +1,65 @@
+{
+  "absolute_url": "/opinion/9231201/in-re-daniels/",
+  "attorney": "Petition for writ of habeas corpus denied.",
+  "caseName": "In re Daniels",
+  "caseNameFull": "In Re Vernon Shawn DANIELS, Jr.",
+  "citation": [
+    "139 S. Ct. 1219",
+    "203 L. Ed. 2d 259"
+  ],
+  "citeCount": 0,
+  "cluster_id": 9231201,
+  "court": "Supreme Court of the United States",
+  "court_citation_string": "SCOTUS",
+  "court_id": "scotus",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2019-02-19",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "18-7260",
+  "docket_id": 66497619,
+  "judge": "Consideration, Took",
+  "lexisCite": "",
+  "meta": {
+    "timestamp": "2026-03-12T23:46:33.535852Z",
+    "date_created": "2022-11-28T14:53:44.199940Z",
+    "score": {
+      "bm25": 69.27398
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [],
+      "download_url": null,
+      "id": 9226002,
+      "joined_by_ids": [],
+      "local_path": null,
+      "meta": {
+        "timestamp": "2026-03-12T23:46:33.539098Z",
+        "date_created": "2022-11-28T14:53:44.207066Z"
+      },
+      "ordering_key": null,
+      "per_curiam": false,
+      "sha1": "",
+      "snippet": "\nJustice KAGAN took no part in the consideration or decision of this petition.\n",
+      "type": "lead-opinion"
+    }
+  ],
+  "panel_ids": [],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    9226002
+  ],
+  "source": "U",
+  "status": "Published",
+  "suitNature": "",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:scotus filed_after:2015-01-01"
+}

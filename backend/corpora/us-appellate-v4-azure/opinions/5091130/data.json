@@ -1,0 +1,72 @@
+{
+  "absolute_url": "/opinion/5091130/ramirez-v-bryan-collier-executive/",
+  "attorney": "Seth Kretzer, Law Office of Seth Kretzer, Houston, TX, for Plaintiff-Appellant., Jennifer Wren Morris, Office of the Attorney General, Financial Litigation & Charitable Trusts Division, Austin, TX, for Defendants-Appellees.",
+  "caseName": "Ramirez v. Bryan Collier, Executive",
+  "caseNameFull": "",
+  "citation": [
+    "10 F.4th 561"
+  ],
+  "citeCount": 1,
+  "cluster_id": 5091130,
+  "court": "Court of Appeals for the Fifth Circuit",
+  "court_citation_string": "5th Cir.",
+  "court_id": "ca5",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2021-09-06",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "21-70004",
+  "docket_id": 60364663,
+  "judge": "Dennis, Execution, Higginbotham, Motion, Owen, Stay",
+  "lexisCite": "",
+  "meta": {
+    "timestamp": "2026-12-04T08:29:52.546533Z",
+    "date_created": "2021-09-06T18:00:20.290194Z",
+    "score": {
+      "bm25": 16.812284
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [],
+      "download_url": null,
+      "id": 11824902,
+      "joined_by_ids": [],
+      "local_path": null,
+      "meta": {
+        "timestamp": "2026-12-04T08:29:08.386518Z",
+        "date_created": "2026-12-04T08:29:07.812558Z"
+      },
+      "ordering_key": 1,
+      "per_curiam": true,
+      "sha1": "",
+      "snippet": "\nPER CURIAM:\nJohn Henry Ramirez was convicted in a Texas state court of capital murder and was sentenced to death. He exhausted his state-court appeals, then sought and was denied habeas corpus relief in the state and federal courts. The State of Texas set an execution date of September 8, 2021. Ramirez has filed suit under 42 U.S.C. \u00a7 1983, contending that the manner in which Texas plans to execute him will violate the Free Exercise ",
+      "type": "lead-opinion"
+    }
+  ],
+  "panel_ids": [
+    858,
+    1453,
+    2480
+  ],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    4908511,
+    11824902,
+    11824903,
+    11824904,
+    11824905
+  ],
+  "source": "CS",
+  "status": "Published",
+  "suitNature": "Death Penalty w/ Counsel",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:ca5 filed_after:2015-01-01"
+}

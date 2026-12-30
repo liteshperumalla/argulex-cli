@@ -1,0 +1,68 @@
+{
+  "absolute_url": "/opinion/10372389/maxwell-v-thomas/",
+  "attorney": "William Maxwell, Beaumont, TX, Pro Se., James Garland Gillingham, U.S. Attorney's Office, Eastern District of Texas, Tyler, TX, Michael Wayne Lockhart, Esq., Assistant U.S. Attorney, U.S. Attorney's Office, Beaumont, TX, for Respondent\u2014Appellee.",
+  "caseName": "Maxwell v. Thomas",
+  "caseNameFull": "",
+  "citation": [
+    "133 F.4th 453"
+  ],
+  "citeCount": 24,
+  "cluster_id": 10372389,
+  "court": "Court of Appeals for the Fifth Circuit",
+  "court_citation_string": "5th Cir.",
+  "court_id": "ca5",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2025-04-03",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "23-40699",
+  "docket_id": 69842333,
+  "judge": "Davis, Elrod, Ramirez",
+  "lexisCite": "",
+  "meta": {
+    "timestamp": "2026-11-29T08:40:11.013317Z",
+    "date_created": "2025-04-04T00:00:44.950539Z",
+    "score": {
+      "bm25": 16.196903
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [],
+      "download_url": null,
+      "id": 11586528,
+      "joined_by_ids": [],
+      "local_path": null,
+      "meta": {
+        "timestamp": "2026-11-29T08:40:10.812558Z",
+        "date_created": "2026-11-29T08:40:07.584062Z"
+      },
+      "ordering_key": 1,
+      "per_curiam": true,
+      "sha1": "",
+      "snippet": "\nPer Curiam:\nWilliam Maxwell, federal prisoner #71944-279, appeals the dismissal of his 28 U.S.C. \u00a7 2241 petition for writ of habeas corpus. He argues that the district court erred in determining that he failed to exhaust administrative remedies under the First Step Act of 2018.\nWe have previously held that a habeas petition \"is the proper vehicle to seek release from custody,\" while a civil rights suit under Bivens v. Six Unknown Named Age",
+      "type": "lead-opinion"
+    }
+  ],
+  "panel_ids": [
+    826,
+    992
+  ],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    10838977,
+    11586528
+  ],
+  "source": "CS",
+  "status": "Published",
+  "suitNature": "Prisoner w/ out Counsel",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:ca5 filed_after:2015-01-01"
+}

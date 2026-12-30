@@ -1,0 +1,17 @@
+# Local-only files. This checkout intentionally contains the public release.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.py[cod]
+__pycache__/
+.DS_Store
+.venv/
+venv/
+build/
+patches/
+*.log
+backend/corpora/*/index/chroma/
+backend/corpora/*/index/.*log

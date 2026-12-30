@@ -1,0 +1,69 @@
+{
+  "absolute_url": "/opinion/9419773/johnson-v-lumpkin/",
+  "attorney": "Jeffrey R. Newberry, David R. Dow, University of Houston, Law Center, Houston, TX, for Petitioner-Appellant., Tomee Morgan Heining, Assistant Attorney General, Office of the Attorney General, Criminal Appeals Division, Edward Larry Marshall, Office of the Attorney General, Financial Litigation & Charitable Trusts Division, Austin, TX, for Respondent-Appellee.",
+  "caseName": "Johnson v. Lumpkin",
+  "caseNameFull": "",
+  "citation": [
+    "76 F.4th 1037"
+  ],
+  "citeCount": 3,
+  "cluster_id": 9419773,
+  "court": "Court of Appeals for the Fifth Circuit",
+  "court_citation_string": "5th Cir.",
+  "court_id": "ca5",
+  "court_jurisdiction": null,
+  "dateArgued": null,
+  "dateFiled": "2023-08-11",
+  "dateReargued": null,
+  "dateReargumentDenied": null,
+  "docketNumber": "22-70005",
+  "docket_id": 67617749,
+  "judge": "Elrod, Oldham, Wilson",
+  "lexisCite": "",
+  "meta": {
+    "timestamp": "2026-11-29T23:35:51.424155Z",
+    "date_created": "2023-08-11T18:02:58.739683Z",
+    "score": {
+      "bm25": 12.930786
+    }
+  },
+  "neutralCite": "",
+  "non_participating_judge_ids": [],
+  "opinions": [
+    {
+      "author_id": null,
+      "cites": [],
+      "download_url": null,
+      "id": 11647347,
+      "joined_by_ids": [],
+      "local_path": null,
+      "meta": {
+        "timestamp": "2026-11-29T23:35:07.389931Z",
+        "date_created": "2026-11-29T23:35:06.121953Z"
+      },
+      "ordering_key": 1,
+      "per_curiam": true,
+      "sha1": "",
+      "snippet": "\nPer Curiam:\nThe petition for rehearing en banc fails to identify a ground warranting review by the en banc court. Accordingly, the petition is DENIED. We briefly address the arguments presented in the petition, as well as the ethical concerns posed by counsel's behavior in this litigation.\nAppellant Matthew Johnson filed a petition for a writ of habeas corpus, and separately moved to recuse the district judge",
+      "type": "lead-opinion"
+    }
+  ],
+  "panel_ids": [
+    992,
+    8616,
+    14470
+  ],
+  "panel_names": [],
+  "posture": "",
+  "procedural_history": "",
+  "scdb_id": "",
+  "sibling_ids": [
+    11647347,
+    9555335
+  ],
+  "source": "CS",
+  "status": "Published",
+  "suitNature": "Death Penalty w/ Counsel",
+  "syllabus": "",
+  "_argulex_import_query": "habeas corpus court:ca5 filed_after:2015-01-01"
+}
