@@ -107,6 +107,7 @@ fetch("/auth/status", {cache:"no-store"}).then(r=>r.ok?r.json():null).then(s=>{
   const sources = document.querySelector("#sources");
   const retrieval = document.querySelector("#retrieval");
   const retrievalLabels = {
+    "scope-abstained": "Corpus coverage check · no search or model call",
     "azure-hybrid": "Azure Search keywords + local vectors",
     "azure-cloud-hybrid": "Azure Search vectors + keywords",
     "azure-cloud-no-keyword-matches": "Azure Search vectors (no keyword matches)",
@@ -379,6 +380,7 @@ fetch("/auth/status", {cache:"no-store"}).then(r=>r.ok?r.json():null).then(s=>{
     retrieval.hidden = true;
     status.textContent = "Retrieving passages…";
     let complete = false;
+    let abstained = false;
     let records = [];
 
     function handleEvent(frame) {
@@ -393,6 +395,8 @@ fetch("/auth/status", {cache:"no-store"}).then(r=>r.ok?r.json():null).then(s=>{
         records = JSON.parse(value);
         showSources(records);
         status.textContent = records.length ? "Drafting answer…" : "";
+      } else if (type === "abstention") {
+        abstained = true;
       } else if (type === "authority") {
         showAuthority(JSON.parse(value));
       } else if (type === "generation_error") {
@@ -439,8 +443,8 @@ fetch("/auth/status", {cache:"no-store"}).then(r=>r.ok?r.json():null).then(s=>{
       }
       if (!complete) throw new Error("The connection ended before the answer finished.");
       showSources(records, linkCitations(records), true);
-      status.textContent = "Research complete.";
-      if (records.length && answer.textContent.trim()) {
+      status.textContent = abstained ? "Insufficient evidence — no answer generated." : "Research complete.";
+      if (!abstained && records.length && answer.textContent.trim()) {
         snapshot = {question: prompt, answer: answer.textContent, provider: chosenProvider,
                     sources: records, retrieval: retrieval.textContent};
         updateWorkspaceControls();

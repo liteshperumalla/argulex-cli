@@ -14,7 +14,7 @@ RUNTIME = (
     "cosmos_workspace.py",
     "document_intelligence.py", "embeddings.py", "entra_auth.py", "groq_client.py",
     "hybrid_search.py", "key_vault.py", "main.py", "opinions.py", "providers.py",
-    "telemetry.py", "research.html", "documents.html", "prompt_shields.py",
+    "telemetry.py", "research.html", "documents.html", "prompt_shields.py", "research_scope.py",
 )
 
 

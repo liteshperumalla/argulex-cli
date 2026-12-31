@@ -82,3 +82,18 @@ The previous immutable image is restored with the existing Cosmos, guardrail
 and monitoring settings. Rollback does not require an unexpired GitHub artifact
 or a live Prompt Shields API response. No automatic rollback or app start is
 attempted; inspect the app state after any failure before retrying.
+
+## Corpus coverage regression
+
+Run `python -m backend.evaluate_scope` against the shipped public opinion metadata.
+The benchmark exercises explicit unavailable authorities, future filing years,
+unprovided documents, known aliases and ordinary issue questions. CI runs the
+same checks offline, and verifies early abstentions do not call search, shields
+or a model. The API emits `event: abstention` with a fixed reason, and the UI
+prevents saving an abstained answer as completed research.
+
+These are conservative scope checks, not an answerability classifier. An
+unmatched name/citation can be a spelling or citation-format issue. Ambiguous
+questions and ordinary issue searches still use retrieval; the checks do not
+validate claim-level support or the currency of law. Compare retrieval and
+review citations separately with the existing retrieval benchmark.

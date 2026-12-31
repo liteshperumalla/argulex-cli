@@ -100,7 +100,7 @@ def capture_answers(labels, url, provider, output):
         for label in labels:
             result = {
                 "label": label, "answer": "", "sources": [], "error": None,
-                "complete": False, "retrieval": None,
+                "complete": False, "retrieval": None, "server_abstention": None,
             }
             event, data = "message", []
             try:
@@ -118,6 +118,8 @@ def capture_answers(labels, url, provider, output):
                             payload = "\n".join(data)
                             if event == "sources":
                                 result["sources"] = json.loads(payload)
+                            elif event == "abstention":
+                                result["server_abstention"] = json.loads(payload)["reason"]
                             elif event == "generation_error":
                                 result["error"] = payload
                             elif event == "message":
@@ -144,7 +146,7 @@ def capture_answers(labels, url, provider, output):
                 case_hits += case_hit is True
                 excerpt_labels += excerpt_hit is not None
                 excerpt_hits += excerpt_hit is True
-            result["abstained"] = None
+            result["abstained"] = True if result["complete"] and result["server_abstention"] else None
             result["disposition_correct"] = None
             result["citations_support_claims"] = None
             report.write(json.dumps(result, ensure_ascii=False) + "\n")

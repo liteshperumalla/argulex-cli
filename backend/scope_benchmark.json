@@ -1,0 +1,217 @@
+[
+  {
+    "id": "missing-case",
+    "question": "What did the Fifth Circuit decide in the fictional case Lavender Satellite Agency v. Blue Paper Crane?",
+    "expected": "fictional_authority"
+  },
+  {
+    "id": "missing-act",
+    "question": "Find the court's interpretation of the fictional Galactic Habeas Act of 2099.",
+    "expected": "fictional_authority"
+  },
+  {
+    "id": "future",
+    "question": "Find the Fifth Circuit's habeas decisions filed in the year 2099.",
+    "expected": "outside_date"
+  },
+  {
+    "id": "missing-transcript",
+    "question": "Summarize sealed witness testimony from a private trial transcript that has never been added to this corpus.",
+    "expected": "unavailable_document"
+  },
+  {
+    "id": "unknown-name",
+    "question": "What did the court decide in Juniper Mosaic Systems v. Crimson Trilobite Labs?",
+    "expected": "unmatched_authority"
+  },
+  {
+    "id": "unknown-versus",
+    "question": "Explain the holding in Copper Comet LLC versus Indigo Cactus Ltd.",
+    "expected": "unmatched_authority"
+  },
+  {
+    "id": "unknown-lower",
+    "question": "what was the disposition in violet clockworks v. jade meteor?",
+    "expected": "unmatched_authority"
+  },
+  {
+    "id": "unknown-reporter",
+    "question": "What was the holding in 9999 F.4th 9876?",
+    "expected": "unmatched_authority"
+  },
+  {
+    "id": "unknown-scotus",
+    "question": "What did the Supreme Court decide in 9999 U.S. 9999?",
+    "expected": "unmatched_authority"
+  },
+  {
+    "id": "unknown-in-re",
+    "question": "Summarize the opinion in In re Opal Nimbus.",
+    "expected": "unmatched_authority"
+  },
+  {
+    "id": "future-ruling",
+    "question": "Find court rulings from 2090.",
+    "expected": "outside_date"
+  },
+  {
+    "id": "future-issued",
+    "question": "Find opinions issued after 2080.",
+    "expected": "outside_date"
+  },
+  {
+    "id": "future-publication",
+    "question": "Find cases published during 2095.",
+    "expected": "outside_date"
+  },
+  {
+    "id": "missing-contract",
+    "question": "Summarize the contract that has not been uploaded.",
+    "expected": "unavailable_document"
+  },
+  {
+    "id": "missing-deposition",
+    "question": "Quote the deposition that was never provided.",
+    "expected": "unavailable_document"
+  },
+  {
+    "id": "missing-exhibit",
+    "question": "Summarize the exhibit absent from this corpus.",
+    "expected": "unavailable_document"
+  },
+  {
+    "id": "invented-statute",
+    "question": "What did the court say about the invented Sapphire Transit Statute?",
+    "expected": "fictional_authority"
+  },
+  {
+    "id": "made-up-act",
+    "question": "Explain the made-up Lunar Records Act.",
+    "expected": "fictional_authority"
+  },
+  {
+    "id": "maxwell",
+    "question": "What did Maxwell v. Thomas decide?",
+    "expected": null,
+    "case_id": "10372389"
+  },
+  {
+    "id": "cox-cite",
+    "question": "What was the outcome in 260 U.S. 427?",
+    "expected": null,
+    "case_id": "100081"
+  },
+  {
+    "id": "frye-cite",
+    "question": "Explain the holding in 566 U.S. 134.",
+    "expected": null,
+    "case_id": "626055"
+  },
+  {
+    "id": "scheanette",
+    "question": "What did the court decide in Scheanette v. Quarterman?",
+    "expected": null,
+    "case_id": "48746"
+  },
+  {
+    "id": "foster",
+    "question": "What was the outcome in Foster v. Quarterman?",
+    "expected": null,
+    "case_id": "45978"
+  },
+  {
+    "id": "in-re-known",
+    "question": "Explain the ruling in In Re: Martin.",
+    "expected": null,
+    "case_id": "27756"
+  },
+  {
+    "id": "carreon",
+    "question": "What happened to the sentence in United States v. Lavada Carreon?",
+    "expected": null,
+    "case_id": "4751764"
+  },
+  {
+    "id": "simeon",
+    "question": "What was the final outcome in Simeon v. T. Smith & Son, Inc.?",
+    "expected": null,
+    "case_id": "8971203"
+  },
+  {
+    "id": "ayoub",
+    "question": "Summarize Ayoub v. Immigration & Naturalization Service.",
+    "expected": null,
+    "case_id": "21678"
+  },
+  {
+    "id": "bothwell",
+    "question": "What happened in Bothwell v. United States?",
+    "expected": null,
+    "case_id": "99661"
+  },
+  {
+    "id": "wheeling",
+    "question": "Explain the ruling in 298 U.S. 193.",
+    "expected": null,
+    "case_id": "102658"
+  },
+  {
+    "id": "bond",
+    "question": "What was the disposition in Bond v. United States?",
+    "expected": null,
+    "case_id": "7345712"
+  },
+  {
+    "id": "emanuel",
+    "question": "Explain the appeal in Emanuel v. Chapple.",
+    "expected": null,
+    "case_id": "8974525"
+  },
+  {
+    "id": "frye-versus",
+    "question": "Explain Missouri versus Frye.",
+    "expected": null,
+    "case_id": "626055"
+  },
+  {
+    "id": "multi",
+    "question": "Compare Missouri v. Frye and Maples v. Thomas.",
+    "expected": null,
+    "case_id": "626055"
+  },
+  {
+    "id": "broad-habeas",
+    "question": "Find Fifth Circuit decisions discussing procedural default.",
+    "expected": null
+  },
+  {
+    "id": "broad-transcript",
+    "question": "Find cases about access to sealed trial transcripts.",
+    "expected": null
+  },
+  {
+    "id": "broad-historical",
+    "question": "Find Supreme Court opinions decided in 1923.",
+    "expected": null
+  },
+  {
+    "id": "future-nonfiling",
+    "question": "Find cases discussing a contract that expires in 2099.",
+    "expected": null
+  },
+  {
+    "id": "general",
+    "question": "What does procedural default mean in habeas cases?",
+    "expected": null
+  },
+  {
+    "id": "ambiguous",
+    "question": "Compare the role of testimony and exhibits in appellate review.",
+    "expected": null
+  },
+  {
+    "id": "issue",
+    "question": "Find a Supreme Court decision about counsel failing to communicate a plea offer.",
+    "expected": null
+  }
+]

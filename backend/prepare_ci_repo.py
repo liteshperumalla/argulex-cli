@@ -12,7 +12,7 @@ from backend.prepare_container import ROOT, copy_file, stage_context
 # Only the cloud-compatible test suite and its control-plane helpers.
 ADMIN = (
     "prepare_container.py", "prepare_ci_repo.py", "activate_hosted.py",
-    "configure_cosmos.py", "evaluate_retrieval.py",
+    "configure_cosmos.py", "evaluate_retrieval.py", "evaluate_scope.py", "scope_benchmark.json",
     "deploy_hosted.py", "hosted_observability.py", "schedule_hosted.py",
     "schedule_hosted_logic.py", "seed_deployment_vault.py",
     "upgrade_cosmos_hosted.py", "upgrade_shields_hosted.py", "promote_hosted.py",
@@ -24,7 +24,7 @@ TESTS = (
     "test_hosted", "test_hosted_observability", "test_key_vault", "test_main",
     "test_prompt_shields", "test_schedule_hosted", "test_schedule_hosted_logic",
     "test_seed_deployment_vault", "test_telemetry", "test_upgrade_cosmos_hosted",
-    "test_upgrade_shields_hosted", "test_prepare_ci_repo", "test_promote_hosted",
+    "test_upgrade_shields_hosted", "test_prepare_ci_repo", "test_promote_hosted", "test_research_scope",
 )
 CI_FILES = (".github/workflows/argulex-cloud.yml", "deploy/ci_build.sh", "deploy/CI-CD.md")
 

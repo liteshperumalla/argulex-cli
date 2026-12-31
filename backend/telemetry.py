@@ -28,7 +28,7 @@ RETRIEVAL = frozenset({
     "azure-cloud-vector-fallback",
     "local-fallback", "vector-fallback", "vector-only",
 })
-GENERATION = frozenset({"completed", "failed", "no_sources"})
+GENERATION = frozenset({"completed", "failed", "no_sources", "abstained"})
 STATUS = frozenset({"2xx", "3xx", "4xx", "5xx", "incomplete"})
 METHODS = frozenset({"GET", "POST", "DELETE"})
 
