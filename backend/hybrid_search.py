@@ -69,7 +69,15 @@ def keyword_search(index):
     store = getattr(index, "vector_store", None)
     if store is None:
         return None
-    from llama_index.vector_stores.chroma import ChromaVectorStore
+    try:
+        from llama_index.vector_stores.chroma import ChromaVectorStore
+    except ModuleNotFoundError as error:
+        # The cloud runtime intentionally omits the optional local Chroma
+        # adapter. There is no local keyword store to construct in that image.
+        # Do not suppress failures in dependencies of an installed adapter.
+        if error.name in ("llama_index.vector_stores", "llama_index.vector_stores.chroma"):
+            return None
+        raise
     if isinstance(store, ChromaVectorStore):
         return KeywordSearch(store.client)
     return None

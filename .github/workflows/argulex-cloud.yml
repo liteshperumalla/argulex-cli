@@ -33,7 +33,7 @@ jobs:
         run: bash deploy/ci_build.sh
 
   publish:
-    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' && github.repository == 'liteshperumalla/argulex-ci'
+    if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main' && github.repository == 'liteshperumalla/argulex-cli'
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:

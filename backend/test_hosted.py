@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 import tempfile
 from unittest import TestCase
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 from contextlib import ExitStack
 
 from fastapi.testclient import TestClient
@@ -63,6 +63,35 @@ class HostedTests(TestCase):
             self.assertEqual(client.post("/auth/logout", headers={"Origin": "https://evil.invalid"}).status_code, 403)
             self.assertEqual(client.post("/auth/logout", headers=HEADERS).status_code, 303)
             self.assertFalse(client.get("/auth/status").json()["signed_in"])
+
+
+class OptionalLocalKeywordTests(TestCase):
+    def setUp(self):
+        from backend.hybrid_search import keyword_search
+        keyword_search.cache_clear()
+        self.addCleanup(keyword_search.cache_clear)
+
+    def test_cloud_image_without_local_chroma_adapter(self):
+        from backend.hybrid_search import keyword_search
+        real_import = __import__
+        for missing in ("llama_index.vector_stores", "llama_index.vector_stores.chroma"):
+            def import_without_adapter(name, *args, **kwargs):
+                if name == "llama_index.vector_stores.chroma":
+                    raise ModuleNotFoundError("Optional adapter absent", name=missing)
+                return real_import(name, *args, **kwargs)
+            with patch("builtins.__import__", side_effect=import_without_adapter):
+                self.assertIsNone(keyword_search(Mock()))
+
+    def test_broken_installed_adapter_is_not_silently_ignored(self):
+        from backend.hybrid_search import keyword_search
+        real_import = __import__
+        def import_broken_adapter(name, *args, **kwargs):
+            if name == "llama_index.vector_stores.chroma":
+                raise ModuleNotFoundError("Missing transitive dependency", name="unexpected_dependency")
+            return real_import(name, *args, **kwargs)
+        with patch("builtins.__import__", side_effect=import_broken_adapter):
+            with self.assertRaises(ModuleNotFoundError):
+                keyword_search(Mock())
 
 
 class PackagingTests(TestCase):

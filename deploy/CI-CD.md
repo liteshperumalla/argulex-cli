@@ -9,14 +9,14 @@ copy its Git history.
 
 ## Setup
 
-1. Create an empty **private** repository named `liteshperumalla/argulex-ci`.
+1. Create an empty **private** repository named `liteshperumalla/argulex-cli`.
 2. Review all exported files before committing; the opinion corpus contains
    public court decisions and associated metadata. Keep the repository private
    and subject to your intended data handling policy.
 3. Push this checkout to that repository's main branch. CI runs on main pushes
    and pull requests, with read-only source access.
 4. In the existing private **argulex-cloud** GitHub package settings, grant
-   `argulex-ci` **Write** access under Manage Actions access. Do not change
+   `argulex-cli` **Write** access under Manage Actions access. Do not change
    package visibility or add Azure credentials to GitHub.
 5. Set GitHub Actions spending limits appropriately for the account. Workflows
    use one standard Linux runner, a 15 minute timeout, and no paid Azure calls.
