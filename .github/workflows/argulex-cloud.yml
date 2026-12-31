@@ -68,6 +68,22 @@ jobs:
           [[ "$media" == application/vnd.oci.image.manifest.v1+json || "$media" == application/vnd.docker.distribution.manifest.v2+json ]]
           pinned="$package@$digest"
           docker buildx imagetools inspect "$pinned"
+          python3 - "$pinned" "$tag" <<'PYTHON'
+          import json, os, sys
+          from pathlib import Path
+          directory = Path(os.environ["RUNNER_TEMP"]) / "argulex-release"
+          directory.mkdir(exist_ok=True)
+          receipt = {
+              "repository": os.environ["GITHUB_REPOSITORY"],
+              "run_id": int(os.environ["GITHUB_RUN_ID"]),
+              "attempt": int(os.environ["GITHUB_RUN_ATTEMPT"]),
+              "commit": os.environ["GITHUB_SHA"],
+              "image": sys.argv[1],
+              "tag": sys.argv[2],
+              "platform": "linux/amd64",
+          }
+          (directory / "release.json").write_text(json.dumps(receipt, sort_keys=True) + "\n")
+          PYTHON
           {
             echo '### Tested release candidate'
             echo
@@ -77,3 +93,10 @@ jobs:
             echo
             echo 'Azure has not been modified. Promote only after review.'
           } >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload release receipt
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: argulex-release-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/argulex-release/release.json
+          if-no-files-found: error
+          retention-days: 7

@@ -34,3 +34,51 @@ Review the candidate and the hosted health/configuration before a separate
 approved Azure promotion during the existing weekday maintenance window.
 Never deploy a mutable tag. Keep the previous pinned digest available for
 rollback. The weekday scheduler, free-tier quotas and Key Vault are unchanged.
+
+
+## Controlled Azure promotion and rollback
+
+A successful manually dispatched publishing run on main writes a small release
+receipt artifact (7-day retention). Review the run and obtain its numeric ID from
+the Actions page. The local operator must have GitHub CLI read access and an
+authenticated Azure CLI; no Azure credential is stored in the workflow.
+
+From the original project, record the current image with:
+
+```bash
+CURRENT_IMAGE=$(az containerapp show --name argulex --resource-group rg-Argulex \
+  --query 'properties.template.containers[0].image' -o tsv)
+```
+
+Supply the successful publish run ID, not a push/verify-only run:
+
+```bash
+../venv/bin/python -m backend.promote_hosted \
+  --run-id "$RELEASE_RUN_ID" --expected-image "$CURRENT_IMAGE" \
+  --allow-tested-spaincentral
+```
+
+After reviewing the dry run and confirming the weekday maintenance window,
+repeat with `--apply`. The tool checks the exact successful manual workflow,
+publish steps, release receipt, image digest, existing hosted configuration,
+scheduler, and live synthetic Prompt Shields checks. It saves a local
+non-secret rollback record in `build/releases/<run-id>-<attempt>.json` before
+requesting the Azure image-only upgrade. A fresh audit refuses detected drift.
+The existing Azure resources, scaling, identity and secrets are retained.
+
+After promotion, verify the pinned image and revision health, sign in, and test
+a public research question and saved workspace. A configuration-level success
+is not itself an end-to-end health guarantee.
+
+If rollback is needed, retain the local record and old GHCR image, then use:
+
+```bash
+../venv/bin/python -m backend.promote_hosted \
+  --rollback-record build/releases/<run-id>-<attempt>.json
+```
+
+Review the rollback dry run, then add `--apply` during the maintenance window.
+The previous immutable image is restored with the existing Cosmos, guardrail
+and monitoring settings. Rollback does not require an unexpired GitHub artifact
+or a live Prompt Shields API response. No automatic rollback or app start is
+attempted; inspect the app state after any failure before retrying.

@@ -15,7 +15,7 @@ ADMIN = (
     "configure_cosmos.py", "evaluate_retrieval.py",
     "deploy_hosted.py", "hosted_observability.py", "schedule_hosted.py",
     "schedule_hosted_logic.py", "seed_deployment_vault.py",
-    "upgrade_cosmos_hosted.py", "upgrade_shields_hosted.py",
+    "upgrade_cosmos_hosted.py", "upgrade_shields_hosted.py", "promote_hosted.py",
 )
 TESTS = (
     "test_activate_hosted", "test_azure_language", "test_azure_search",
@@ -24,7 +24,7 @@ TESTS = (
     "test_hosted", "test_hosted_observability", "test_key_vault", "test_main",
     "test_prompt_shields", "test_schedule_hosted", "test_schedule_hosted_logic",
     "test_seed_deployment_vault", "test_telemetry", "test_upgrade_cosmos_hosted",
-    "test_upgrade_shields_hosted", "test_prepare_ci_repo",
+    "test_upgrade_shields_hosted", "test_prepare_ci_repo", "test_promote_hosted",
 )
 CI_FILES = (".github/workflows/argulex-cloud.yml", "deploy/ci_build.sh", "deploy/CI-CD.md")
 
